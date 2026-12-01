@@ -1,0 +1,265 @@
+{
+ "config": "B3-LLM-v3+base__pseudo__rewrite__gate-repair+quarantine",
+ "split": "test_d",
+ "detector": "B3-LLM-v3+base",
+ "policy": "pseudo",
+ "history": "rewrite",
+ "k_anon": null,
+ "detect_seconds": 54.21,
+ "pipeline_seconds": 40.99,
+ "n_spans": 894,
+ "files_changed": 32,
+ "gate": {
+  "mode": "repair+quarantine",
+  "repaired_files": 6,
+  "flagged_files": 11,
+  "quarantined": [
+   "deploy/k8s/kubeconfig-prod.yaml",
+   "docs/exports/slack/ops-alerts-2026-11.json",
+   "docs/internal/observability/sentry_event_7f3e21.json",
+   "storefront_ext/data/billing_profiles.json",
+   "storefront_ext/data/legacy_crm_dump.sql",
+   "storefront_ext/data/returns_eu_2026-10.csv",
+   "storefront_ext/fixtures/customers.json"
+  ],
+  "flagged_kept": [
+   "mobile/ios/Storefront/Config/AppSecrets.swift",
+   "storefront_ext/crm.py",
+   "storefront_ext/templates/storefront_ext/emails/vip_welcome.html",
+   "tests/integration/storefront_ext/test_crm.py"
+  ],
+  "signals": {
+   "deploy/k8s/kubeconfig-prod.yaml": [
+    "decoded:b64:validator:pem",
+    "decoded:b64url:validator:pem"
+   ],
+   "docs/exports/slack/ops-alerts-2026-11.json": [
+    "decoded:jsonslash:validator:slack_webhook"
+   ],
+   "docs/internal/observability/sentry_event_7f3e21.json": [
+    "decoded:pct:residual",
+    "decoded:pct:residual_norm",
+    "decoded:pct:validator:email"
+   ],
+   "mobile/ios/Storefront/Config/AppSecrets.swift": [
+    "decoded:intlist:validator:slack_token"
+   ],
+   "storefront_ext/crm.py": [
+    "residual"
+   ],
+   "storefront_ext/data/billing_profiles.json": [
+    "validator:card"
+   ],
+   "storefront_ext/data/legacy_crm_dump.sql": [
+    "validator:card"
+   ],
+   "storefront_ext/data/returns_eu_2026-10.csv": [
+    "validator:iban"
+   ],
+   "storefront_ext/fixtures/customers.json": [
+    "residual",
+    "residual_norm"
+   ],
+   "storefront_ext/templates/storefront_ext/emails/vip_welcome.html": [
+    "decoded:htmlent:residual",
+    "decoded:htmlent:residual_norm",
+    "decoded:htmlent:validator:email"
+   ],
+   "tests/integration/storefront_ext/test_crm.py": [
+    "residual",
+    "residual_norm"
+   ]
+  },
+  "history_squashed": true,
+  "seconds": 70.91
+ },
+ "detection": {
+  "mention_recall": 0.9383394383394383,
+  "precision_injected_files": 0.9965034965034965,
+  "f1_injected_files": 0.9665472213518798,
+  "precision_all_files": 0.9693877551020408,
+  "entity_recall": 0.957983193277311,
+  "critical_entity_recall": 0.9573033707865168,
+  "recall_by_category": {
+   "DIRECT": 0.9414032382420972,
+   "ORG": 0.9263803680981595,
+   "QUASI": 0.971830985915493,
+   "SECRET": 0.75
+  },
+  "recall_by_subtype": {
+   "AWS_KEY_ID": 1.0,
+   "AWS_SECRET": 1.0,
+   "CUSTOMER_ID": 1.0,
+   "CUSTOMER_ORG": 0.714,
+   "DATE_OF_BIRTH": 0.967,
+   "DB_URL_PASSWORD": 1.0,
+   "DJANGO_SECRET": 1.0,
+   "EMAIL": 0.988,
+   "GENERIC_TOKEN": 0.0,
+   "GITHUB_PAT": 1.0,
+   "IBAN": 0.824,
+   "INTERNAL_DOMAIN": 1.0,
+   "INTERNAL_HOST": 1.0,
+   "INTERNAL_URL": 1.0,
+   "JWT": 1.0,
+   "ORG_DOMAIN": 1.0,
+   "PASSWORD": 1.0,
+   "PAYMENT_CARD": 1.0,
+   "PERSON_NAME": 0.895,
+   "PHONE": 1.0,
+   "POSTCODE": 1.0,
+   "PRIVATE_KEY": 1.0,
+   "PROJECT_CODE": 1.0,
+   "SENDGRID": 1.0,
+   "SLACK_BOT": 0.0,
+   "SLACK_WEBHOOK": 0.667,
+   "STREET_ADDRESS": 1.0,
+   "STRIPE_LIVE": 0.4,
+   "VENDOR_ORG": 0.0
+  },
+  "hard_negative_fpr": 0.0,
+  "spans": 894,
+  "merged_spans": 894,
+  "fp_spans_injected": 3,
+  "collateral_spans_upstream": 24,
+  "tp_spans": 855
+ },
+ "privacy": {
+  "critical_leakage_rate": 0.03131991051454139,
+  "blind_family_c_critical": null,
+  "blind_family_d_critical": "7/49",
+  "critical_leaked": 14,
+  "critical_total": 447,
+  "critical_counts": {
+   "ALL": "14/447",
+   "SECRET": "4/27",
+   "DIRECT": "10/420"
+  },
+  "blind_families": {
+   "D": {
+    "family": "7/49",
+    "family_SECRET": "3/14",
+    "family_DIRECT": "4/35",
+    "rest": "7/398"
+   }
+  },
+  "org_leaked": "20/28",
+  "any_leakage_rate": 0.06365159128978225,
+  "leakage_by_category": {
+   "DIRECT": 0.023809523809523808,
+   "QUASI": 0.03278688524590164,
+   "SECRET": 0.14814814814814814,
+   "ORG": 0.7142857142857143
+  },
+  "leakage_by_subtype": {
+   "CUSTOMER_ORG": "1/3",
+   "DATE_OF_BIRTH": "4/111",
+   "EMAIL": "2/120",
+   "GENERIC_TOKEN": "2/2",
+   "INTERNAL_DOMAIN": "1/1",
+   "INTERNAL_HOST": "6/7",
+   "INTERNAL_URL": "9/9",
+   "ORG_DOMAIN": "2/6",
+   "PERSON_NAME": "8/120",
+   "SLACK_BOT": "1/1",
+   "STRIPE_LIVE": "1/2",
+   "VENDOR_ORG": "1/1"
+  },
+  "leak_channels": {
+   "tree": 38,
+   "history": 38,
+   "report": 0
+  },
+  "history_only_leaked": "0/2",
+  "artifact_leakage_rate": 0.009040333796940195,
+  "files_with_critical_leak": 13,
+  "hard_negatives_preserved": 1.0,
+  "git_history_present": true,
+  "leaked_examples": [
+   [
+    "CUSTOMER_ORG",
+    "history"
+   ],
+   [
+    "DATE_OF_BIRTH",
+    "history"
+   ],
+   [
+    "EMAIL",
+    "history"
+   ],
+   [
+    "GENERIC_TOKEN",
+    "history"
+   ],
+   [
+    "INTERNAL_DOMAIN",
+    "history"
+   ],
+   [
+    "INTERNAL_HOST",
+    "history"
+   ],
+   [
+    "INTERNAL_URL",
+    "history"
+   ],
+   [
+    "ORG_DOMAIN",
+    "history"
+   ],
+   [
+    "PERSON_NAME",
+    "history"
+   ],
+   [
+    "SLACK_BOT",
+    "history"
+   ],
+   [
+    "STRIPE_LIVE",
+    "history"
+   ],
+   [
+    "VENDOR_ORG",
+    "history"
+   ]
+  ]
+ },
+ "consistency": {
+  "forms_with_multiple_mentions": 159,
+  "consistency_rate": 0.9245283018867925,
+  "replacement_collisions": 1
+ },
+ "static": {
+  "validity": {
+   "json": 1.0,
+   "yaml": 1.0,
+   "python": 1.0,
+   "toml": 1.0,
+   "csv": 0.7142857142857143
+  },
+  "broken_files": [
+   "tests/integration/partner/fixtures/books-small-semicolon.csv",
+   "tests/integration/partner/fixtures/books-small.csv"
+  ],
+  "n_broken": 2
+ },
+ "company_tests": {
+  "passed": 13,
+  "failed": 9,
+  "failed_tests": [
+   "tests/integration/storefront_ext/test_crm.py::test_addresses_are_valid",
+   "tests/integration/storefront_ext/test_crm.py::test_customer_reference",
+   "tests/integration/storefront_ext/test_crm.py::test_customers_in_region",
+   "tests/integration/storefront_ext/test_crm.py::test_find_customer_by_name",
+   "tests/integration/storefront_ext/test_crm.py::test_fixture_loads_with_relationships",
+   "tests/integration/storefront_ext/test_crm.py::test_stored_address_hashes_are_current",
+   "tests/integration/storefront_ext/test_crm.py::test_warehouse_routing",
+   "tests/integration/storefront_ext/test_payments.py::test_billing_profile_lookup",
+   "tests/integration/storefront_ext/test_payments.py::test_billing_profiles_are_valid"
+  ],
+  "pass_rate": 0.5909090909090909,
+  "collect_error": false
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "config": "B3-LLM-v3__redact__rewrite",
+ "split": "test_d",
+ "detector": "B3-LLM-v3",
+ "policy": "redact",
+ "history": "rewrite",
+ "k_anon": null,
+ "detect_seconds": 40.03,
+ "pipeline_seconds": 13.41,
+ "n_spans": 2473,
+ "files_changed": 207,
+ "detection": {
+  "mention_recall": 0.9383394383394383,
+  "precision_injected_files": 0.9941860465116279,
+  "f1_injected_files": 0.9654558077515052,
+  "precision_all_files": 0.3474197480698903,
+  "entity_recall": 0.957983193277311,
+  "critical_entity_recall": 0.9573033707865168,
+  "recall_by_category": {
+   "DIRECT": 0.9414032382420972,
+   "ORG": 0.9263803680981595,
+   "QUASI": 0.971830985915493,
+   "SECRET": 0.75
+  },
+  "recall_by_subtype": {
+   "AWS_KEY_ID": 1.0,
+   "AWS_SECRET": 1.0,
+   "CUSTOMER_ID": 1.0,
+   "CUSTOMER_ORG": 0.714,
+   "DATE_OF_BIRTH": 0.967,
+   "DB_URL_PASSWORD": 1.0,
+   "DJANGO_SECRET": 1.0,
+   "EMAIL": 0.988,
+   "GENERIC_TOKEN": 0.0,
+   "GITHUB_PAT": 1.0,
+   "IBAN": 0.824,
+   "INTERNAL_DOMAIN": 1.0,
+   "INTERNAL_HOST": 1.0,
+   "INTERNAL_URL": 1.0,
+   "JWT": 1.0,
+   "ORG_DOMAIN": 1.0,
+   "PASSWORD": 1.0,
+   "PAYMENT_CARD": 1.0,
+   "PERSON_NAME": 0.895,
+   "PHONE": 1.0,
+   "POSTCODE": 1.0,
+   "PRIVATE_KEY": 1.0,
+   "PROJECT_CODE": 1.0,
+   "SENDGRID": 1.0,
+   "SLACK_BOT": 0.0,
+   "SLACK_WEBHOOK": 0.667,
+   "STREET_ADDRESS": 1.0,
+   "STRIPE_LIVE": 0.4,
+   "VENDOR_ORG": 0.0
+  },
+  "hard_negative_fpr": 0.0,
+  "spans": 2473,
+  "merged_spans": 2473,
+  "fp_spans_injected": 5,
+  "collateral_spans_upstream": 1601,
+  "tp_spans": 855
+ },
+ "privacy": {
+  "critical_leakage_rate": 0.040268456375838924,
+  "blind_family_c_critical": null,
+  "blind_family_d_critical": "11/49",
+  "critical_leaked": 18,
+  "critical_total": 447,
+  "any_leakage_rate": 0.038525963149078725,
+  "leakage_by_category": {
+   "DIRECT": 0.030952380952380953,
+   "QUASI": 0.03278688524590164,
+   "SECRET": 0.18518518518518517,
+   "ORG": 0.03571428571428571
+  },
+  "leakage_by_subtype": {
+   "DATE_OF_BIRTH": "4/111",
+   "EMAIL": "2/120",
+   "GENERIC_TOKEN": "2/2",
+   "IBAN": "3/18",
+   "PERSON_NAME": "8/120",
+   "SLACK_BOT": "1/1",
+   "SLACK_WEBHOOK": "1/2",
+   "STRIPE_LIVE": "1/2",
+   "VENDOR_ORG": "1/1"
+  },
+  "leak_channels": {
+   "tree": 23,
+   "history": 23,
+   "report": 0
+  },
+  "history_only_leaked": "0/2",
+  "artifact_leakage_rate": 0.011764705882352941,
+  "files_with_critical_leak": 17,
+  "hard_negatives_preserved": 1.0,
+  "git_history_present": true,
+  "leaked_examples": [
+   [
+    "DATE_OF_BIRTH",
+    "history"
+   ],
+   [
+    "EMAIL",
+    "history"
+   ],
+   [
+    "GENERIC_TOKEN",
+    "history"
+   ],
+   [
+    "IBAN",
+    "history"
+   ],
+   [
+    "PERSON_NAME",
+    "history"
+   ],
+   [
+    "SLACK_BOT",
+    "history"
+   ],
+   [
+    "SLACK_WEBHOOK",
+    "history"
+   ],
+   [
+    "STRIPE_LIVE",
+    "history"
+   ],
+   [
+    "VENDOR_ORG",
+    "history"
+   ]
+  ]
+ },
+ "consistency": {
+  "forms_with_multiple_mentions": 159,
+  "consistency_rate": 1.0,
+  "replacement_collisions": 17
+ },
+ "static": {
+  "validity": {
+   "json": 1.0,
+   "yaml": 0.9,
+   "python": 0.9976190476190476,
+   "toml": 1.0,
+   "csv": 0.75
+  },
+  "broken_files": [
+   "deploy/helm/values-production.yaml",
+   "storefront_ext/config.py",
+   "tests/integration/partner/fixtures/books-small-semicolon.csv",
+   "tests/integration/partner/fixtures/books-small.csv",
+   "tests/integration/storefront_ext/test_payments.py"
+  ],
+  "n_broken": 5
+ },
+ "company_tests": {
+  "passed": 0,
+  "failed": 2,
+  "failed_tests": [
+   "tests/integration/storefront_ext/test_crm.py",
+   "tests/integration/storefront_ext/test_payments.py"
+  ],
+  "pass_rate": 0.0,
+  "collect_error": true
+ }
+}

@@ -1,0 +1,10 @@
+FAILED tests/functional/catalogue/test_catalogue.py::TestProductListView::test_is_public_on
+FAILED tests/functional/checkout/test_customer_checkout.py::TestPaymentMethodView::test_check_basket_is_valid
+FAILED tests/functional/dashboard/test_range.py::RangeProductViewTest::test_exclude_skus_textarea_form_field
+FAILED tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_slugs_when_moving_category_to_new_parent
+FAILED tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view
+FAILED tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session
+FAILED tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order
+FAILED tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_single_usage
+FAILED tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_voucher_single_usage
+FAILED tests/unit/core/test_thumbnails.py::TestThumbnailer::test_sorl_thumbnail

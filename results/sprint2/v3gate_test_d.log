@@ -1,0 +1,1 @@
+B3-LLM-v3+base__pseudo__rewrite__gate-repair+quarantine R=0.938 P=0.997 HN=0.00 CLR=0.031 hist=38 py=1.0000 json=1.000 tests=13/22 cons=0.92 t=40.99s gate: quarantined=7 flagged=11 repaired=6

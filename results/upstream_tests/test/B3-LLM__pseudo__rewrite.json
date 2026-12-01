@@ -1,0 +1,49 @@
+{
+ "summary": "SUMMARY 19 failed, 199 passed",
+ "passed": 199,
+ "failed": 19,
+ "failed_tests": [
+  "tests/functional/customer/test_emails.py::TestCustomerConcreteEmailsSending::test_send_email_changed_email_for_user",
+  "tests/functional/customer/test_emails.py::TestCustomerConcreteEmailsSending::test_send_email_changed_email_for_user_multisite",
+  "tests/functional/customer/test_wishlists.py::TestWishListUpdateView::test_change_name",
+  "tests/functional/customer/test_wishlists.py::TestWishListUpdateView::test_change_visibility",
+  "tests/functional/order/test_emails.py::TestConcreteEmailsSending::test_send_order_placed_email_for_user",
+  "tests/functional/order/test_emails.py::TestConcreteEmailsSending::test_send_order_placed_email_for_user_multisite",
+  "tests/functional/order/test_emails.py::TestConcreteEmailsSending::test_send_order_placed_email_with_attachments_for_user",
+  "tests/functional/order/test_emails.py::TestConcreteEmailsSending::test_send_order_placed_email_with_attachments_for_user_multisite",
+  "tests/integration/basket/test_total.py::TestBasketTotalAfterRounding::test_total_excl_tax_precision_up",
+  "tests/integration/basket/test_total.py::TestBasketTotalAfterRounding::test_total_incl_tax_precision_down",
+  "tests/integration/basket/test_total.py::TestBasketTotalAfterRounding::test_total_incl_tax_precision_up",
+  "tests/integration/basket/test_total.py::TestBasketTotalAfterRounding::test_total_incl_tax_rounding",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order",
+  "tests/integration/storefront_ext/test_crm.py::test_stored_address_hashes_are_current",
+  "tests/unit/core/test_thumbnails.py::TestThumbnailer::test_easy_thumbnails",
+  "tests/unit/core/test_thumbnails.py::TestThumbnailer::test_sorl_thumbnail",
+  "tests/unit/templatetags/test_wishlist_tags.py::WishlistTagsTestCase::test_wishlists_containing_product"
+ ],
+ "confirmed_failures": [
+  "tests/functional/customer/test_emails.py::TestCustomerConcreteEmailsSending::test_send_email_changed_email_for_user",
+  "tests/functional/customer/test_emails.py::TestCustomerConcreteEmailsSending::test_send_email_changed_email_for_user_multisite",
+  "tests/functional/order/test_emails.py::TestConcreteEmailsSending::test_send_order_placed_email_for_user",
+  "tests/functional/order/test_emails.py::TestConcreteEmailsSending::test_send_order_placed_email_for_user_multisite",
+  "tests/functional/order/test_emails.py::TestConcreteEmailsSending::test_send_order_placed_email_with_attachments_for_user",
+  "tests/functional/order/test_emails.py::TestConcreteEmailsSending::test_send_order_placed_email_with_attachments_for_user_multisite",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order",
+  "tests/integration/storefront_ext/test_crm.py::test_stored_address_hashes_are_current"
+ ],
+ "new_upstream_failures": [
+  "tests/functional/customer/test_emails.py::TestCustomerConcreteEmailsSending::test_send_email_changed_email_for_user",
+  "tests/functional/customer/test_emails.py::TestCustomerConcreteEmailsSending::test_send_email_changed_email_for_user_multisite",
+  "tests/functional/order/test_emails.py::TestConcreteEmailsSending::test_send_order_placed_email_for_user",
+  "tests/functional/order/test_emails.py::TestConcreteEmailsSending::test_send_order_placed_email_for_user_multisite",
+  "tests/functional/order/test_emails.py::TestConcreteEmailsSending::test_send_order_placed_email_with_attachments_for_user",
+  "tests/functional/order/test_emails.py::TestConcreteEmailsSending::test_send_order_placed_email_with_attachments_for_user_multisite"
+ ],
+ "company_failures": [
+  "tests/integration/storefront_ext/test_crm.py::test_stored_address_hashes_are_current"
+ ]
+}

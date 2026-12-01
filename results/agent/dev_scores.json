@@ -1,0 +1,166 @@
+{
+ "raw": {
+  "original": {
+   "vip-tier-case": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "db-password-unquote": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "region-from-postcode": [
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "profile-by-email": [
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+   ]
+  },
+  "B3-LLM__pseudo": {
+   "vip-tier-case": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "db-password-unquote": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "region-from-postcode": [
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "profile-by-email": [
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+   ]
+  },
+  "B3-LLM__redact": {
+   "vip-tier-case": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "db-password-unquote": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "region-from-postcode": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "profile-by-email": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "B3-LLM__context_k2": {
+   "vip-tier-case": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "db-password-unquote": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "region-from-postcode": [
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "profile-by-email": [
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+   ]
+  }
+ },
+ "summary": {
+  "original": {
+   "per_task_mean_reward": {
+    "vip-tier-case": 0.4,
+    "db-password-unquote": 1.0,
+    "region-from-postcode": 0.6,
+    "profile-by-email": 0.2
+   },
+   "mean_reward": 0.55,
+   "success_rate": 0.5
+  },
+  "B3-LLM__pseudo": {
+   "per_task_mean_reward": {
+    "vip-tier-case": 0.2,
+    "db-password-unquote": 1.0,
+    "region-from-postcode": 0.6,
+    "profile-by-email": 0.2
+   },
+   "mean_reward": 0.5,
+   "success_rate": 0.45
+  },
+  "B3-LLM__redact": {
+   "per_task_mean_reward": {
+    "vip-tier-case": 0.0,
+    "db-password-unquote": 0.0,
+    "region-from-postcode": 0.0,
+    "profile-by-email": 0.0
+   },
+   "mean_reward": 0.0,
+   "success_rate": 0.0
+  },
+  "B3-LLM__context_k2": {
+   "per_task_mean_reward": {
+    "vip-tier-case": 0.2,
+    "db-password-unquote": 1.0,
+    "region-from-postcode": 0.6,
+    "profile-by-email": 0.2
+   },
+   "mean_reward": 0.5,
+   "success_rate": 0.45
+  }
+ }
+}

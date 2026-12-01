@@ -1,0 +1,26 @@
+{
+ "summary": "SUMMARY 1824 passed, 8 failed, 2 skipped",
+ "passed": 1824,
+ "failed": 8,
+ "failed_tests": [
+  "tests/functional/catalogue/test_catalogue.py::TestProductListView::test_is_public_on",
+  "tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_slugs_when_moving_category_to_new_parent",
+  "tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_when_moving_category_to_new_sibling",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_single_usage",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_voucher_single_usage"
+ ],
+ "confirmed_failures": [
+  "tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_when_moving_category_to_new_sibling",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_single_usage",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_voucher_single_usage"
+ ],
+ "host": "local",
+ "new_upstream_failures": [],
+ "company_failures": []
+}

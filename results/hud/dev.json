@@ -1,0 +1,592 @@
+{
+ "sdk": "hud==0.6.24",
+ "runtime": "hud.runtime.LocalRuntime",
+ "split": "dev",
+ "variants": {
+  "original": {
+   "tasks": {
+    "vip-tier-case": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "original",
+       "task_id": "vip-tier-case"
+      },
+      "slug": "oscar-task-28801538"
+     },
+     "ref": {
+      "reward": 1.0,
+      "status": "completed",
+      "seconds": 21.2
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 20.3
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 16.1
+     },
+     "valid": true
+    },
+    "db-password-unquote": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "original",
+       "task_id": "db-password-unquote"
+      },
+      "slug": "oscar-task-d2627fe3"
+     },
+     "ref": {
+      "reward": 1.0,
+      "status": "completed",
+      "seconds": 18.3
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 17.3
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 12.7
+     },
+     "valid": true
+    },
+    "region-from-postcode": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "original",
+       "task_id": "region-from-postcode"
+      },
+      "slug": "oscar-task-62f7de26"
+     },
+     "ref": {
+      "reward": 1.0,
+      "status": "completed",
+      "seconds": 11.4
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 11.8
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 12.0
+     },
+     "valid": true
+    },
+    "profile-by-email": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "original",
+       "task_id": "profile-by-email"
+      },
+      "slug": "oscar-task-2e8c8dad"
+     },
+     "ref": {
+      "reward": 1.0,
+      "status": "completed",
+      "seconds": 11.2
+     },
+     "wrong": {
+      "reward": 0.6666666666666666,
+      "status": "completed",
+      "seconds": 11.7
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 11.3
+     },
+     "valid": true
+    }
+   },
+   "valid_tasks": 4
+  },
+  "B3-LLM__pseudo": {
+   "tasks": {
+    "vip-tier-case": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM__pseudo",
+       "task_id": "vip-tier-case"
+      },
+      "slug": "oscar-task-5d4cbc57"
+     },
+     "ref": {
+      "reward": 1.0,
+      "status": "completed",
+      "seconds": 16.1
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 11.1
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 10.8
+     },
+     "valid": true
+    },
+    "db-password-unquote": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM__pseudo",
+       "task_id": "db-password-unquote"
+      },
+      "slug": "oscar-task-ee86768f"
+     },
+     "ref": {
+      "reward": 1.0,
+      "status": "completed",
+      "seconds": 11.0
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 10.9
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 11.1
+     },
+     "valid": true
+    },
+    "region-from-postcode": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM__pseudo",
+       "task_id": "region-from-postcode"
+      },
+      "slug": "oscar-task-649b8915"
+     },
+     "ref": {
+      "reward": 1.0,
+      "status": "completed",
+      "seconds": 13.9
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 11.0
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 11.8
+     },
+     "valid": true
+    },
+    "profile-by-email": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM__pseudo",
+       "task_id": "profile-by-email"
+      },
+      "slug": "oscar-task-1622dc5c"
+     },
+     "ref": {
+      "reward": 1.0,
+      "status": "completed",
+      "seconds": 11.6
+     },
+     "wrong": {
+      "reward": 0.6666666666666666,
+      "status": "completed",
+      "seconds": 11.3
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 12.2
+     },
+     "valid": true
+    }
+   },
+   "valid_tasks": 4
+  },
+  "B3-LLM__redact": {
+   "tasks": {
+    "vip-tier-case": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM__redact",
+       "task_id": "vip-tier-case"
+      },
+      "slug": "oscar-task-d03bcc4e"
+     },
+     "ref": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 12.4
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 5.8
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.7
+     },
+     "valid": false
+    },
+    "db-password-unquote": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM__redact",
+       "task_id": "db-password-unquote"
+      },
+      "slug": "oscar-task-14430ca3"
+     },
+     "ref": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 20.1
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 9.4
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 7.7
+     },
+     "valid": false
+    },
+    "region-from-postcode": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM__redact",
+       "task_id": "region-from-postcode"
+      },
+      "slug": "oscar-task-85bc3415"
+     },
+     "ref": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.5
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.3
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.9
+     },
+     "valid": false
+    },
+    "profile-by-email": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM__redact",
+       "task_id": "profile-by-email"
+      },
+      "slug": "oscar-task-775917b7"
+     },
+     "ref": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.7
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 7.2
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.8
+     },
+     "valid": false
+    }
+   },
+   "valid_tasks": 0
+  },
+  "B3-LLM-v4__pseudo": {
+   "tasks": {
+    "vip-tier-case": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM-v4__pseudo",
+       "task_id": "vip-tier-case"
+      },
+      "slug": "oscar-task-d2ea44d3"
+     },
+     "ref": {
+      "reward": 1.0,
+      "status": "completed",
+      "seconds": 20.5
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 11.5
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 12.1
+     },
+     "valid": true
+    },
+    "db-password-unquote": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM-v4__pseudo",
+       "task_id": "db-password-unquote"
+      },
+      "slug": "oscar-task-afc86e93"
+     },
+     "ref": {
+      "reward": 1.0,
+      "status": "completed",
+      "seconds": 12.6
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 18.3
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 20.2
+     },
+     "valid": true
+    },
+    "region-from-postcode": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM-v4__pseudo",
+       "task_id": "region-from-postcode"
+      },
+      "slug": "oscar-task-867d1729"
+     },
+     "ref": {
+      "reward": 1.0,
+      "status": "completed",
+      "seconds": 18.5
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 16.6
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 15.2
+     },
+     "valid": true
+    },
+    "profile-by-email": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM-v4__pseudo",
+       "task_id": "profile-by-email"
+      },
+      "slug": "oscar-task-b54b5713"
+     },
+     "ref": {
+      "reward": 1.0,
+      "status": "completed",
+      "seconds": 20.3
+     },
+     "wrong": {
+      "reward": 0.6666666666666666,
+      "status": "completed",
+      "seconds": 14.5
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 18.0
+     },
+     "valid": true
+    }
+   },
+   "valid_tasks": 4
+  },
+  "B3-LLM-v4__redact": {
+   "tasks": {
+    "vip-tier-case": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM-v4__redact",
+       "task_id": "vip-tier-case"
+      },
+      "slug": "oscar-task-d0e9f3e8"
+     },
+     "ref": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 15.7
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.8
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 8.0
+     },
+     "valid": false
+    },
+    "db-password-unquote": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM-v4__redact",
+       "task_id": "db-password-unquote"
+      },
+      "slug": "oscar-task-f9658fe0"
+     },
+     "ref": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 21.4
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.4
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.5
+     },
+     "valid": false
+    },
+    "region-from-postcode": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM-v4__redact",
+       "task_id": "region-from-postcode"
+      },
+      "slug": "oscar-task-eb6b0299"
+     },
+     "ref": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.6
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.1
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.6
+     },
+     "valid": false
+    },
+    "profile-by-email": {
+     "task_row": {
+      "env": "reposhield-oscar",
+      "id": "oscar-task",
+      "args": {
+       "split": "dev",
+       "variant": "B3-LLM-v4__redact",
+       "task_id": "profile-by-email"
+      },
+      "slug": "oscar-task-775a77c5"
+     },
+     "ref": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.4
+     },
+     "wrong": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.2
+     },
+     "nochange": {
+      "reward": 0.0,
+      "status": "completed",
+      "seconds": 6.3
+     },
+     "valid": false
+    }
+   },
+   "valid_tasks": 0
+  }
+ }
+}

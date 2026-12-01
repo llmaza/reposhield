@@ -1,0 +1,25 @@
+
+tests/integration/catalogue/test_category.py::TestMovingACategory::test_fix_tree
+  <project>/third_party/django-oscar/tests/integration/catalogue/test_category.py:105: RemovedInTreebeard8Warning: Using Category.fix_tree() is deprecated. Use Category.objects.fix_tree() instead.
+    Category.fix_tree(fix_paths=True)
+
+tests/integration/catalogue/test_category.py::TestMovingACategory::test_fix_tree
+  <project>/third_party/django-oscar/tests/integration/catalogue/test_category.py:105: RemovedInTreebeard8Warning: Using Category.get_root_nodes() is deprecated. Use Category.objects.get_root_nodes() instead.
+    Category.fix_tree(fix_paths=True)
+
+tests/integration/catalogue/test_category.py::TestCategoryFactory::test_can_create_multiple_categories
+  <project>/third_party/django-oscar/tests/integration/catalogue/test_category.py:138: RemovedInTreebeard8Warning: Using Category.get_parent() is deprecated. Use Category.objects.get_parent() instead.
+    self.assertEqual(category.get_parent().name, "Factual")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/functional/catalogue/test_catalogue.py::TestProductListView::test_shows_pagination_navigation_for_multiple_pages
+FAILED tests/integration/catalogue/test_category.py::TestCategoryFactory::test_can_create_parent_and_child_categories
+FAILED tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_slugs_when_moving_category_to_new_parent
+FAILED tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_when_moving_category_to_new_sibling
+FAILED tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view
+FAILED tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session
+FAILED tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order
+FAILED tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_single_usage
+FAILED tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_voucher_single_usage
+9 failed, 1801 passed, 2 skipped, 3657 warnings, 104 subtests passed in 845.15s (0:14:05)

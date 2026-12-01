@@ -1,0 +1,32 @@
+# environments and caches
+.venv/
+.venv-oscar/
+__pycache__/
+*.pyc
+.pytest_cache/
+# pinned upstream checkout (re-clone at a5ed3c9, see README)
+third_party/
+# generated benchmark repositories and sanitized outputs (synthetic data; regenerate with the build scripts)
+benchmarks/build/
+benchmarks/out/
+environments/build/
+environments/hud_export/
+# large intermediate span caches (regenerate; small JSON metrics are kept)
+results/spans/**/chunks.jsonl
+results/spans/**/*.pkl
+results/spans/**/gliner.jsonl
+results/matrix_local_old/
+# never commit keys
+*.key
+# packaging / editor / OS artifacts
+*.egg-info/
+build/
+dist/
+.DS_Store
+.env
+.env.*
+# all span caches (synthetic benchmark text + model outputs; regenerate on a GPU host, see README)
+results/spans/
+# private, not part of the public research artifact
+application/
+research/archive_sprint1/

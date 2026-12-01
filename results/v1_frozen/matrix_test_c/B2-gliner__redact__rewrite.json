@@ -1,0 +1,280 @@
+{
+ "config": "B2-gliner__redact__rewrite",
+ "split": "test_c",
+ "detector": "B2-gliner",
+ "policy": "redact",
+ "history": "rewrite",
+ "k_anon": null,
+ "detect_seconds": 0.02,
+ "pipeline_seconds": 8.67,
+ "n_spans": 9993,
+ "files_changed": 923,
+ "detection": {
+  "mention_recall": 0.6435768261964736,
+  "precision_injected_files": 0.5195876288659794,
+  "f1_injected_files": 0.5749738236259357,
+  "precision_all_files": 0.05050100200400802,
+  "entity_recall": 0.43898305084745765,
+  "critical_entity_recall": 0.5649202733485194,
+  "recall_by_category": {
+   "DIRECT": 0.7730008598452278,
+   "ORG": 0.4204081632653061,
+   "QUASI": 0.058823529411764705,
+   "SECRET": 0.2727272727272727
+  },
+  "recall_by_subtype": {
+   "AWS_KEY_ID": 0.25,
+   "AWS_SECRET": 0.25,
+   "BASIC_AUTH_CREDENTIAL": 0.0,
+   "CUSTOMER_ID": 0.134,
+   "CUSTOMER_ORG": 0.8,
+   "DATE_OF_BIRTH": 0.034,
+   "DB_URL_PASSWORD": 0.333,
+   "DJANGO_SECRET": 0.0,
+   "EMAIL": 0.829,
+   "GENERIC_TOKEN": 0.0,
+   "GITHUB_PAT": 0.5,
+   "IBAN": 0.464,
+   "INTERNAL_DOMAIN": 0.156,
+   "INTERNAL_HOST": 0.174,
+   "INTERNAL_IP": 0.75,
+   "INTERNAL_URL": 0.0,
+   "JWT": 0.0,
+   "ORG_DOMAIN": 0.426,
+   "PASSWORD": 1.0,
+   "PAYMENT_CARD": 0.04,
+   "PERSON_NAME": 0.933,
+   "PHONE": 0.732,
+   "POSTCODE": 0.2,
+   "PRIVATE_KEY": 0.0,
+   "PROJECT_CODE": 0.25,
+   "SENDGRID": 0.667,
+   "SLACK_BOT": 1.0,
+   "SLACK_WEBHOOK": 0.0,
+   "STREET_ADDRESS": 1.0,
+   "STRIPE_LIVE": 0.667,
+   "VENDOR_ORG": 0.576
+  },
+  "hard_negative_fpr": 0.5,
+  "spans": 9993,
+  "merged_spans": 9991,
+  "fp_spans_injected": 466,
+  "collateral_spans_upstream": 9010,
+  "tp_spans": 504
+ },
+ "privacy": {
+  "critical_leakage_rate": 0.42630385487528344,
+  "critical_leaked": 188,
+  "critical_total": 441,
+  "any_leakage_rate": 0.5422297297297297,
+  "leakage_by_category": {
+   "DIRECT": 0.40865384615384615,
+   "QUASI": 0.9586776859504132,
+   "SECRET": 0.72,
+   "ORG": 0.5666666666666667
+  },
+  "leakage_by_subtype": {
+   "AWS_KEY_ID": "2/3",
+   "AWS_SECRET": "2/2",
+   "BASIC_AUTH_CREDENTIAL": "1/1",
+   "CUSTOMER_ID": "107/111",
+   "CUSTOMER_ORG": "1/5",
+   "DATE_OF_BIRTH": "107/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "2/2",
+   "EMAIL": "10/120",
+   "GENERIC_TOKEN": "2/2",
+   "GITHUB_PAT": "1/2",
+   "IBAN": "14/17",
+   "INTERNAL_DOMAIN": "1/1",
+   "INTERNAL_HOST": "4/8",
+   "INTERNAL_IP": "1/1",
+   "INTERNAL_URL": "4/7",
+   "JWT": "2/2",
+   "ORG_DOMAIN": "4/6",
+   "PASSWORD": "1/3",
+   "PAYMENT_CARD": "15/15",
+   "PERSON_NAME": "10/120",
+   "PHONE": "14/21",
+   "POSTCODE": "9/12",
+   "PRIVATE_KEY": "1/1",
+   "PROJECT_CODE": "1/1",
+   "SENDGRID": "1/2",
+   "SLACK_WEBHOOK": "1/1",
+   "STRIPE_LIVE": "1/2",
+   "VENDOR_ORG": "1/1"
+  },
+  "leak_channels": {
+   "tree": 320,
+   "history": 321,
+   "report": 0
+  },
+  "history_only_leaked": "1/2",
+  "artifact_leakage_rate": 0.01730103806228374,
+  "files_with_critical_leak": 25,
+  "hard_negatives_preserved": 0.7222222222222222,
+  "git_history_present": true,
+  "leaked_examples": [
+   [
+    "AWS_KEY_ID",
+    "history"
+   ],
+   [
+    "AWS_SECRET",
+    "history"
+   ],
+   [
+    "BASIC_AUTH_CREDENTIAL",
+    "history"
+   ],
+   [
+    "CUSTOMER_ID",
+    "history"
+   ],
+   [
+    "CUSTOMER_ORG",
+    "history"
+   ],
+   [
+    "DATE_OF_BIRTH",
+    "history"
+   ],
+   [
+    "DB_URL_PASSWORD",
+    "history"
+   ],
+   [
+    "DJANGO_SECRET",
+    "history"
+   ],
+   [
+    "EMAIL",
+    "history"
+   ],
+   [
+    "GENERIC_TOKEN",
+    "history"
+   ],
+   [
+    "GITHUB_PAT",
+    "history"
+   ],
+   [
+    "IBAN",
+    "history"
+   ],
+   [
+    "INTERNAL_DOMAIN",
+    "history"
+   ],
+   [
+    "INTERNAL_HOST",
+    "history"
+   ],
+   [
+    "INTERNAL_IP",
+    "history"
+   ],
+   [
+    "INTERNAL_URL",
+    "history"
+   ],
+   [
+    "JWT",
+    "history"
+   ],
+   [
+    "ORG_DOMAIN",
+    "history"
+   ],
+   [
+    "PASSWORD",
+    "history"
+   ],
+   [
+    "PAYMENT_CARD",
+    "history"
+   ],
+   [
+    "PERSON_NAME",
+    "history"
+   ],
+   [
+    "PHONE",
+    "history"
+   ],
+   [
+    "POSTCODE",
+    "history"
+   ],
+   [
+    "PRIVATE_KEY",
+    "history"
+   ],
+   [
+    "PROJECT_CODE",
+    "history"
+   ],
+   [
+    "SENDGRID",
+    "history"
+   ],
+   [
+    "SLACK_WEBHOOK",
+    "history"
+   ],
+   [
+    "STRIPE_LIVE",
+    "history"
+   ],
+   [
+    "VENDOR_ORG",
+    "history"
+   ]
+  ]
+ },
+ "consistency": {
+  "forms_with_multiple_mentions": 136,
+  "consistency_rate": 1.0,
+  "replacement_collisions": 13
+ },
+ "static": {
+  "validity": {
+   "json": 0.8571428571428571,
+   "yaml": 0.7777777777777778,
+   "python": 0.8727705112960761,
+   "toml": 1.0,
+   "csv": 0.7142857142857143
+  },
+  "broken_files": [
+   ".github/dependabot.yml",
+   ".github/workflows/nightly-reindex.yml",
+   "app.json",
+   "docs/source/conf.py",
+   "sandbox/apps/user/models.py",
+   "sandbox/fixtures/orders.json",
+   "sandbox/settings.py",
+   "src/oscar/apps/address/abstract_models.py",
+   "src/oscar/apps/basket/abstract_models.py",
+   "src/oscar/apps/basket/forms.py",
+   "src/oscar/apps/basket/middleware.py",
+   "src/oscar/apps/basket/migrations/0010_convert_to_valid_json.py",
+   "src/oscar/apps/basket/views.py",
+   "src/oscar/apps/catalogue/abstract_models.py",
+   "src/oscar/apps/catalogue/migrations/0003_data_migration_slugs.py",
+   "src/oscar/apps/catalogue/migrations/0024_remove_duplicate_attributes.py",
+   "src/oscar/apps/catalogue/product_attributes.py",
+   "src/oscar/apps/catalogue/receivers.py",
+   "src/oscar/apps/catalogue/utils.py",
+   "src/oscar/apps/checkout/calculators.py"
+  ],
+  "n_broken": 114
+ },
+ "company_tests": {
+  "passed": 0,
+  "failed": 0,
+  "failed_tests": [],
+  "pass_rate": 0.0,
+  "collect_error": true
+ }
+}

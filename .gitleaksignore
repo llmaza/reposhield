@@ -1,0 +1,4 @@
+# Intentional, non-functional synthetic fixtures used by unit tests (see SECURITY.md).
+# Allowlisted per finding (file:rule:line), not globally: any new secret anywhere else still fails the scan.
+tests/test_sprint2.py:generic-api-key:25
+tests/test_sprint2.py:generic-api-key:29

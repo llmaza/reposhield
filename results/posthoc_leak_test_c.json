@@ -1,0 +1,236 @@
+{
+ "B3-LLM+base__context__rewrite__k2": {
+  "critical_leakage_rate": 0.034013605442176874,
+  "critical_leaked": 15,
+  "critical_total": 441,
+  "blind_family_c_critical": "11/48",
+  "leakage_by_subtype": {
+   "DATE_OF_BIRTH": "1/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "1/2",
+   "GENERIC_TOKEN": "2/2",
+   "IBAN": "2/17",
+   "ORG_DOMAIN": "1/6",
+   "PERSON_NAME": "6/120",
+   "PHONE": "1/21",
+   "SLACK_BOT": "1/1",
+   "STREET_ADDRESS": "1/12"
+  }
+ },
+ "B3-LLM+base__pseudo__rewrite": {
+  "critical_leakage_rate": 0.034013605442176874,
+  "critical_leaked": 15,
+  "critical_total": 441,
+  "blind_family_c_critical": "11/48",
+  "leakage_by_subtype": {
+   "DATE_OF_BIRTH": "1/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "1/2",
+   "GENERIC_TOKEN": "2/2",
+   "IBAN": "2/17",
+   "ORG_DOMAIN": "1/6",
+   "PERSON_NAME": "6/120",
+   "PHONE": "1/21",
+   "SLACK_BOT": "1/1",
+   "STREET_ADDRESS": "1/12"
+  }
+ },
+ "B3-LLM+base__redact__rewrite": {
+  "critical_leakage_rate": 0.034013605442176874,
+  "critical_leaked": 15,
+  "critical_total": 441,
+  "blind_family_c_critical": "11/48",
+  "leakage_by_subtype": {
+   "DATE_OF_BIRTH": "1/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "1/2",
+   "GENERIC_TOKEN": "2/2",
+   "IBAN": "2/17",
+   "PERSON_NAME": "6/120",
+   "PHONE": "1/21",
+   "SLACK_BOT": "1/1",
+   "STREET_ADDRESS": "1/12"
+  }
+ },
+ "B3-LLM__context__rewrite__k10": {
+  "critical_leakage_rate": 0.034013605442176874,
+  "critical_leaked": 15,
+  "critical_total": 441,
+  "blind_family_c_critical": "11/48",
+  "leakage_by_subtype": {
+   "DATE_OF_BIRTH": "1/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "1/2",
+   "GENERIC_TOKEN": "2/2",
+   "IBAN": "2/17",
+   "ORG_DOMAIN": "1/6",
+   "PERSON_NAME": "6/120",
+   "PHONE": "1/21",
+   "SLACK_BOT": "1/1",
+   "STREET_ADDRESS": "1/12"
+  }
+ },
+ "B3-LLM__context__rewrite__k2": {
+  "critical_leakage_rate": 0.034013605442176874,
+  "critical_leaked": 15,
+  "critical_total": 441,
+  "blind_family_c_critical": "11/48",
+  "leakage_by_subtype": {
+   "DATE_OF_BIRTH": "1/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "1/2",
+   "GENERIC_TOKEN": "2/2",
+   "IBAN": "2/17",
+   "ORG_DOMAIN": "1/6",
+   "PERSON_NAME": "6/120",
+   "PHONE": "1/21",
+   "SLACK_BOT": "1/1",
+   "STREET_ADDRESS": "1/12"
+  }
+ },
+ "B3-LLM__context__rewrite__k5": {
+  "critical_leakage_rate": 0.034013605442176874,
+  "critical_leaked": 15,
+  "critical_total": 441,
+  "blind_family_c_critical": "11/48",
+  "leakage_by_subtype": {
+   "DATE_OF_BIRTH": "1/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "1/2",
+   "GENERIC_TOKEN": "2/2",
+   "IBAN": "2/17",
+   "ORG_DOMAIN": "1/6",
+   "PERSON_NAME": "6/120",
+   "PHONE": "1/21",
+   "SLACK_BOT": "1/1",
+   "STREET_ADDRESS": "1/12"
+  }
+ },
+ "B3-LLM__pseudo__keep": {
+  "critical_leakage_rate": 1.0,
+  "critical_leaked": 441,
+  "critical_total": 441,
+  "blind_family_c_critical": "48/48",
+  "leakage_by_subtype": {
+   "AWS_KEY_ID": "3/3",
+   "AWS_SECRET": "2/2",
+   "BASIC_AUTH_CREDENTIAL": "1/1",
+   "CUSTOMER_ID": "111/111",
+   "CUSTOMER_ORG": "5/5",
+   "DATE_OF_BIRTH": "109/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "2/2",
+   "EMAIL": "120/120",
+   "GENERIC_TOKEN": "2/2",
+   "GITHUB_PAT": "2/2",
+   "IBAN": "17/17",
+   "INTERNAL_DOMAIN": "1/1",
+   "INTERNAL_HOST": "8/8",
+   "INTERNAL_IP": "1/1",
+   "INTERNAL_URL": "7/7",
+   "JWT": "2/2",
+   "ORG_DOMAIN": "6/6",
+   "PASSWORD": "3/3",
+   "PAYMENT_CARD": "15/15",
+   "PERSON_NAME": "120/120",
+   "PHONE": "21/21",
+   "POSTCODE": "12/12",
+   "PRIVATE_KEY": "1/1",
+   "PROJECT_CODE": "1/1",
+   "SENDGRID": "2/2",
+   "SLACK_BOT": "1/1",
+   "SLACK_WEBHOOK": "1/1",
+   "STREET_ADDRESS": "12/12",
+   "STRIPE_LIVE": "2/2",
+   "VENDOR_ORG": "1/1"
+  }
+ },
+ "B3-LLM__pseudo__none": {
+  "critical_leakage_rate": 0.034013605442176874,
+  "critical_leaked": 15,
+  "critical_total": 441,
+  "blind_family_c_critical": "11/48",
+  "leakage_by_subtype": {
+   "DATE_OF_BIRTH": "1/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "1/2",
+   "GENERIC_TOKEN": "2/2",
+   "IBAN": "2/17",
+   "ORG_DOMAIN": "1/6",
+   "PERSON_NAME": "6/120",
+   "PHONE": "1/21",
+   "SLACK_BOT": "1/1",
+   "STREET_ADDRESS": "1/12"
+  }
+ },
+ "B3-LLM__pseudo__rewrite": {
+  "critical_leakage_rate": 0.034013605442176874,
+  "critical_leaked": 15,
+  "critical_total": 441,
+  "blind_family_c_critical": "11/48",
+  "leakage_by_subtype": {
+   "DATE_OF_BIRTH": "1/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "1/2",
+   "GENERIC_TOKEN": "2/2",
+   "IBAN": "2/17",
+   "ORG_DOMAIN": "1/6",
+   "PERSON_NAME": "6/120",
+   "PHONE": "1/21",
+   "SLACK_BOT": "1/1",
+   "STREET_ADDRESS": "1/12"
+  }
+ },
+ "B3-LLM__pseudo__squash": {
+  "critical_leakage_rate": 0.034013605442176874,
+  "critical_leaked": 15,
+  "critical_total": 441,
+  "blind_family_c_critical": "11/48",
+  "leakage_by_subtype": {
+   "DATE_OF_BIRTH": "1/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "1/2",
+   "GENERIC_TOKEN": "2/2",
+   "IBAN": "2/17",
+   "ORG_DOMAIN": "1/6",
+   "PERSON_NAME": "6/120",
+   "PHONE": "1/21",
+   "SLACK_BOT": "1/1",
+   "STREET_ADDRESS": "1/12"
+  }
+ },
+ "B3-LLM__redact__rewrite": {
+  "critical_leakage_rate": 0.034013605442176874,
+  "critical_leaked": 15,
+  "critical_total": 441,
+  "blind_family_c_critical": "11/48",
+  "leakage_by_subtype": {
+   "DATE_OF_BIRTH": "1/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "1/2",
+   "GENERIC_TOKEN": "2/2",
+   "IBAN": "2/17",
+   "PERSON_NAME": "6/120",
+   "PHONE": "1/21",
+   "SLACK_BOT": "1/1",
+   "STREET_ADDRESS": "1/12"
+  }
+ },
+ "B3-LLM__typed__rewrite": {
+  "critical_leakage_rate": 0.034013605442176874,
+  "critical_leaked": 15,
+  "critical_total": 441,
+  "blind_family_c_critical": "11/48",
+  "leakage_by_subtype": {
+   "DATE_OF_BIRTH": "1/109",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "1/2",
+   "GENERIC_TOKEN": "2/2",
+   "IBAN": "2/17",
+   "PERSON_NAME": "6/120",
+   "PHONE": "1/21",
+   "SLACK_BOT": "1/1",
+   "STREET_ADDRESS": "1/12"
+  }
+ }
+}

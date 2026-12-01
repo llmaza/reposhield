@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reposhield"
+version = "0.1.0"
+description = "Privacy-preserving sanitization of software repositories for AI agent training, with executable utility verification"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "faker==37.*",
+    "pyyaml==6.*",
+    "pyahocorasick==2.*",
+    "phonenumbers==9.*",
+]
+
+[project.optional-dependencies]
+baselines = [
+    "presidio-analyzer==2.2.*",
+    "detect-secrets==1.5.*",
+    "gliner==0.2.*",
+]
+analysis = ["matplotlib==3.10.*", "pandas==2.*", "numpy==2.*"]
+dev = ["pytest==8.*"]
+hud = ["hud==0.6.24"]  # HUD SDK (Python 3.11-3.12); used by environments/hud_env.py
+
+[project.scripts]
+reposhield = "reposhield.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

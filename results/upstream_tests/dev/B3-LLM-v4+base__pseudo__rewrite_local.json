@@ -1,0 +1,38 @@
+{
+ "summary": "SUMMARY 20 failed, 1812 passed, 2 skipped",
+ "passed": 1812,
+ "failed": 20,
+ "failed_tests": [
+  "tests/functional/basket/test_manipulation.py::TestAddingToBasket::test_works_for_child_product",
+  "tests/functional/catalogue/test_catalogue.py::TestProductListView::test_shows_not_available_for_out_of_stock_product",
+  "tests/functional/catalogue/test_catalogue.py::TestProductListView::test_shows_pagination_navigation_for_multiple_pages",
+  "tests/functional/checkout/test_customer_checkout.py::TestShippingAddressView::test_shows_initial_data_if_the_form_has_already_been_submitted",
+  "tests/functional/checkout/test_guest_checkout.py::TestShippingAddressView::test_shows_initial_data_if_the_form_has_already_been_submitted",
+  "tests/functional/checkout/test_guest_checkout.py::TestShippingAddressView::test_skip_unless_basket_requires_shipping",
+  "tests/functional/customer/test_alert.py::TestAUserWithAnActiveStockAlert::test_gets_emailed_when_it_is_back_in_stock",
+  "tests/functional/customer/test_wishlists.py::TestWishListCreateView::test_create_public_wishlist",
+  "tests/functional/dashboard/test_catalogue_bulk_actions.py::TestSetProductPriceFlow::test_list_post_redirects_to_intermediate",
+  "tests/functional/dashboard/test_product.py::TestProductImages::test_product_images_upload",
+  "tests/functional/dashboard/test_range.py::RangeProductFormTests::test_passing_form_return_product_list",
+  "tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_slugs_when_moving_category_to_new_parent",
+  "tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_when_moving_category_to_new_sibling",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_single_usage",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_voucher_single_usage",
+  "tests/integration/storefront_ext/test_crm.py::test_stored_address_hashes_are_current",
+  "tests/unit/core/test_thumbnails.py::TestThumbnailer::test_easy_thumbnails"
+ ],
+ "confirmed_failures": [
+  "tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_when_moving_category_to_new_sibling",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_single_usage",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_voucher_single_usage",
+  "tests/integration/storefront_ext/test_crm.py::test_stored_address_hashes_are_current"
+ ],
+ "host": "local",
+ "new_upstream_failures": [],
+ "company_failures": [
+  "tests/integration/storefront_ext/test_crm.py::test_stored_address_hashes_are_current"
+ ]
+}

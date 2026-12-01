@@ -1,0 +1,19 @@
+{
+ "description": "Finance needs to look up billing profiles from inbound emails, e.g. a remittance from TSINGH@ZELSELKA-PHARMACY.COM should resolve to Theresa Singh's profile (KM-C459748). Implement `find_profile_by_email` in storefront_ext/payments.py (case-insensitive, surrounding whitespace ignored, None if unknown).",
+ "base_ref": "main",
+ "test_path": "tests/integration/storefront_ext/hidden",
+ "test_patch": "--- /dev/null\n+++ b/tests/integration/storefront_ext/hidden/test_profile_by_email.py\n@@ -0,0 +1,13 @@\n+from storefront_ext import payments\n+\n+\n+def test_lookup_case_insensitive():\n+    assert payments.find_profile_by_email(\" TSINGH@ZELSELKA-PHARMACY.COM \")[\"holder\"] == \"Theresa Singh\"\n+\n+\n+def test_lookup_returns_customer_id():\n+    assert payments.find_profile_by_email(\"tsingh@zelselka-pharmacy.com\")[\"customer_id\"] == \"KM-C459748\"\n+\n+\n+def test_unknown_email():\n+    assert payments.find_profile_by_email(\"nobody@example.com\") is None\n",
+ "test_command": "PYTHONPATH=src:. DATABASE_ENGINE=django.db.backends.sqlite3 DATABASE_NAME=:memory: python -m pytest -q -p no:cacheprovider tests/integration/storefront_ext --junitxml={junit_path}",
+ "fail_to_pass": [
+  "tests/integration/storefront_ext/hidden/test_profile_by_email.py::test_lookup_case_insensitive",
+  "tests/integration/storefront_ext/hidden/test_profile_by_email.py::test_lookup_returns_customer_id",
+  "tests/integration/storefront_ext/hidden/test_profile_by_email.py::test_unknown_email"
+ ],
+ "pass_to_pass": "tests/integration/storefront_ext (excluding test_stored_address_hashes_are_current)",
+ "provenance": {
+  "sanitizer": "RepoShield",
+  "variant": "B3-LLM__pseudo",
+  "split": "dev",
+  "reward_validated": true
+ }
+}

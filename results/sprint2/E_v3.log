@@ -1,0 +1,1 @@
+B3-LLM-v3+base__pseudo__rewrite          R=0.974 P=0.985 HN=0.05 CLR=0.047 hist=31 py=1.0000 json=0.957 tests=21/22 cons=0.97 t=98.62s

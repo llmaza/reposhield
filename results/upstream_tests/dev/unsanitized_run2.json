@@ -1,0 +1,23 @@
+{
+ "summary": "10 failed, 1822 passed, 2 skipped, 3692 warnings, 104 subtests passed in 110.09s (0:01:50)",
+ "passed": 1822,
+ "failed": 10,
+ "failed_tests": [
+  "tests/functional/catalogue/test_catalogue.py::TestProductListView::test_is_public_on",
+  "tests/integration/catalogue/reviews/test_forms.py::TestReviewForm::test_cleans_title",
+  "tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_when_moving_category_to_new_sibling",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_single_usage",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_voucher_single_usage",
+  "tests/unit/core/test_thumbnails.py::TestThumbnailer::test_easy_thumbnails",
+  "tests/unit/core/test_thumbnails.py::TestThumbnailer::test_sorl_thumbnail"
+ ],
+ "new_upstream_failures": [
+  "tests/integration/catalogue/reviews/test_forms.py::TestReviewForm::test_cleans_title",
+  "tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_when_moving_category_to_new_sibling",
+  "tests/unit/core/test_thumbnails.py::TestThumbnailer::test_easy_thumbnails"
+ ],
+ "company_failures": []
+}

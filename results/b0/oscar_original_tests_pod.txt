@@ -1,0 +1,1207 @@
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [  3%]
+........................................................................ [  7%]
+........................................................................ [ 11%]
+........................................................................ [ 15%]
+........................................................................ [ 19%]
+..............F...........................F............................. [ 23%]
+...........F............................................................ [ 27%]
+........................................................................ [ 31%]
+.........................FF............................................. [ 35%]
+.............................................................u.....u...u [ 39%]
+u..u...u..u...u......u...............u.uu...u.u.u.uu....u.u.uu.u.uu..u.. [ 42%]
+uuuu....u..u..u.uuuuuu.uu.u...uuu..u...........................F........ [ 45%]
+........................................................................ [ 49%]
+...............................................................uuu..uuuu [ 52%]
+u.uu.u.u.uu..u..u..uuuu.uu.uuu.uuu...u.uu.uuuu.u..u.u...uu.u.u.......... [ 54%]
+..............u.u.uuu.u..............u.uu.uuuuu...u.uu.................. [ 57%]
+.........................................................F.............. [ 61%]
+........................................................................ [ 65%]
+........................................................................ [ 69%]
+........................................................................ [ 73%]
+........................................................................ [ 77%]
+........................................................................ [ 81%]
+........................................................................ [ 85%]
+...................................................s.................... [ 89%]
+..................................................Fs.................... [ 93%]
+...........................................F...................F........ [ 97%]
+............................................                             [100%]
+=================================== FAILURES ===================================
+__________ RangeProductViewTest.test_exclude_skus_textarea_form_field __________
+[gw30] linux -- Python 3.12.3 /root/rs-venv/bin/python
+
+self = <tests.functional.dashboard.test_range.RangeProductViewTest testMethod=test_exclude_skus_textarea_form_field>
+
+    def setUp(self):
+        super().setUp()
+        self.range = Range.objects.create(name="dummy")
+        self.url = reverse("dashboard:range-products", args=(self.range.id,))
+>       self.product1 = create_product(
+            title="Product 1", partner_sku="123123", partner_name="Partner 1"
+        )
+
+tests/functional/dashboard/test_range.py:83: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/oscar/test/factories/__init__.py:115: in create_product
+    product.save()
+src/oscar/apps/catalogue/abstract_models.py:639: in save
+    super().save(*args, **kwargs)
+/root/rs-venv/lib/python3.12/site-packages/django/db/models/base.py:902: in save
+    self.save_base(
+/root/rs-venv/lib/python3.12/site-packages/django/db/models/base.py:1023: in save_base
+    post_save.send(
+/root/rs-venv/lib/python3.12/site-packages/django/dispatch/dispatcher.py:189: in send
+    response = receiver(signal=self, sender=sender, **named)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/root/rs-venv/lib/python3.12/site-packages/haystack/signals.py:49: in handle_save
+    index.update_object(instance, using=using)
+/root/rs-venv/lib/python3.12/site-packages/haystack/indexes.py:324: in update_object
+    backend.update(self, [instance])
+/root/rs-venv/lib/python3.12/site-packages/haystack/backends/whoosh_backend.py:293: in update
+    writer.commit()
+/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py:1037: in commit
+    self.writer.commit(*args, **kwargs)
+/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py:930: in commit
+    self._close_segment()
+/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py:843: in _close_segment
+    self.perdocwriter.close()
+/root/rs-venv/lib/python3.12/site-packages/whoosh/codec/whoosh3.py:267: in close
+    self._cols.save_as_files(self._storage, self._column_filename)
+/root/rs-venv/lib/python3.12/site-packages/whoosh/filedb/compound.py:297: in save_as_files
+    for name, blocks in self._readback():
+/root/rs-venv/lib/python3.12/site-packages/whoosh/filedb/compound.py:279: in _readback
+    self._tempstorage.delete_file(self._tempname)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = FileStorage('/dev/shm/rs/oscar/tests/whoosh_index/MAIN.tmp')
+name = 'pfxjsz89lr9o7bv63ekzth8sjgcd.ctmp'
+
+    def delete_file(self, name):
+        if self.readonly:
+            raise ReadOnlyError
+    
+>       os.remove(self._fpath(name))
+E       FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/rs/oscar/tests/whoosh_index/MAIN.tmp/pfxjsz89lr9o7bv63ekzth8sjgcd.ctmp'
+
+/root/rs-venv/lib/python3.12/site-packages/whoosh/filedb/filestore.py:544: FileNotFoundError
+----------------------------- Captured stderr call -----------------------------
+Preparing object for update
+Traceback (most recent call last):
+  File "/root/rs-venv/lib/python3.12/site-packages/haystack/backends/whoosh_backend.py", line 278, in update
+    writer.update_document(**doc)
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 1024, in update_document
+    self._record("update_document", args, kwargs)
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 1001, in _record
+    getattr(self.writer, method)(*args, **kwargs)
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 483, in update_document
+    with self.searcher() as s:
+         ^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 297, in searcher
+    return Searcher(self.reader(), **kwargs)
+                    ^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 638, in reader
+    return FileIndex._reader(self.storage, self.schema, self.segments,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/index.py", line 529, in _reader
+    return segreader(segments[0])
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/index.py", line 523, in segreader
+    return SegmentReader(storage, schema, segment,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/reading.py", line 610, in __init__
+    files = segment.open_compound_file(storage)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/codec/base.py", line 569, in open_compound_file
+    dbfile = storage.open_file(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/filedb/filestore.py", line 504, in open_file
+    f = StructFile(open(self._fpath(name), "rb"), name=name, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/rs/oscar/tests/whoosh_index/MAIN_yr6m8bkwitj7ay3h.seg'
+------------------------------ Captured log call -------------------------------
+ERROR    haystack:whoosh_backend.py:286 Preparing object for update
+Traceback (most recent call last):
+  File "/root/rs-venv/lib/python3.12/site-packages/haystack/backends/whoosh_backend.py", line 278, in update
+    writer.update_document(**doc)
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 1024, in update_document
+    self._record("update_document", args, kwargs)
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 1001, in _record
+    getattr(self.writer, method)(*args, **kwargs)
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 483, in update_document
+    with self.searcher() as s:
+         ^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 297, in searcher
+    return Searcher(self.reader(), **kwargs)
+                    ^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 638, in reader
+    return FileIndex._reader(self.storage, self.schema, self.segments,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/index.py", line 529, in _reader
+    return segreader(segments[0])
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/index.py", line 523, in segreader
+    return SegmentReader(storage, schema, segment,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/reading.py", line 610, in __init__
+    files = segment.open_compound_file(storage)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/codec/base.py", line 569, in open_compound_file
+    dbfile = storage.open_file(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/whoosh/filedb/filestore.py", line 504, in open_file
+    f = StructFile(open(self._fpath(name), "rb"), name=name, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/rs/oscar/tests/whoosh_index/MAIN_yr6m8bkwitj7ay3h.seg'
+____________________ TestProductListView.test_is_public_on _____________________
+[gw0] linux -- Python 3.12.3 /root/rs-venv/bin/python
+
+self = <tests.functional.catalogue.test_catalogue.TestProductListView testMethod=test_is_public_on>
+
+    def test_is_public_on(self):
+        product = create_product(upc="grote-bats", is_public=True)
+        page = self.app.get(reverse("catalogue:index"))
+        products_on_page = list(page.context["products"])
+        products_on_page = [prd.object for prd in products_on_page]
+>       self.assertEqual(products_on_page, [product])
+E       AssertionError: Lists differ: [None, None, None, None, <Product: Dùｍϻϒ title>] != [<Product: Dùｍϻϒ title>]
+E       
+E       First differing element 0:
+E       None
+E       <Product: Dùｍϻϒ title>
+E       
+E       First list contains 4 additional elements.
+E       First extra element 1:
+E       None
+E       
+E       - [None, None, None, None, <Product: Dùｍϻϒ title>]
+E       + [<Product: Dùｍϻϒ title>]
+
+tests/functional/catalogue/test_catalogue.py:120: AssertionError
+----------------------------- Captured stdout call -----------------------------
+Removing all documents from your index because you said so.
+All documents removed.
+Indexing 0 Products
+----------------------------- Captured stderr call -----------------------------
+Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='4')>'.
+Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='5')>'.
+Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='2')>'.
+Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='3')>'.
+Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='4')>'.
+Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='5')>'.
+Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='2')>'.
+Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='3')>'.
+------------------------------ Captured log call -------------------------------
+ERROR    haystack:models.py:91 Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='4')>'.
+ERROR    haystack:models.py:91 Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='5')>'.
+ERROR    haystack:models.py:91 Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='2')>'.
+ERROR    haystack:models.py:91 Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='3')>'.
+ERROR    sorl.thumbnail.base:base.py:106 [Errno 2] No such file or directory: '/dev/shm/rs/oscar/tests/public/media/image_not_found.jpg'
+Traceback (most recent call last):
+  File "/root/rs-venv/lib/python3.12/site-packages/sorl/thumbnail/base.py", line 104, in get_thumbnail
+    source_image = default.engine.get_image(source)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/sorl/thumbnail/engines/pil_engine.py", line 83, in get_image
+    buffer = BytesIO(source.read())
+                     ^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/sorl/thumbnail/images.py", line 164, in read
+    f = self.storage.open(self.name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/django/core/files/storage/base.py", line 22, in open
+    return self._open(name, mode)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rs-venv/lib/python3.12/site-packages/django/core/files/storage/filesystem.py", line 81, in _open
+    return File(open(self.path(name), mode))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/rs/oscar/tests/public/media/image_not_found.jpg'
+WARNING  sorl.thumbnail.base:base.py:113 Remote file [image_not_found.jpg] at [x155] does not exist
+ERROR    haystack:models.py:91 Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='4')>'.
+ERROR    haystack:models.py:91 Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='5')>'.
+ERROR    haystack:models.py:91 Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='2')>'.
+ERROR    haystack:models.py:91 Object could not be found in database for SearchResult '<SearchResult: catalogue.product (pk='3')>'.
+_______________ TestPaymentMethodView.test_check_basket_is_valid _______________
+[gw3] linux -- Python 3.12.3 /root/rs-venv/bin/python
+
+self = <tests.functional.checkout.test_customer_checkout.TestPaymentMethodView testMethod=test_check_basket_is_valid>
+mock_skip_unless_basket_requires_shipping = <MagicMock name='skip_unless_basket_requires_shipping' id='136735093747312'>
+mock_skip_unless_payment_is_required = <MagicMock name='skip_unless_payment_is_required' id='136735093737184'>
+
+    @mock.patch(
+        "oscar.apps.checkout.session.CheckoutSessionMixin.skip_unless_payment_is_required"
+    )
+    @mock.patch(
+        "oscar.apps.checkout.session.CheckoutSessionMixin.skip_unless_basket_requires_shipping"
+    )
+    def test_check_basket_is_valid(
+        self,
+        mock_skip_unless_basket_requires_shipping,
+        mock_skip_unless_payment_is_required,
+    ):
+        # Add product to basket but then remove its stock so it is not
+        # purchasable.
+>       product = factories.ProductFactory()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/functional/checkout/__init__.py:132: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/root/rs-venv/lib/python3.12/site-packages/factory/base.py:43: in __call__
+    return cls.create(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^
+/root/rs-venv/lib/python3.12/site-packages/factory/base.py:539: in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/root/rs-venv/lib/python3.12/site-packages/factory/django.py:122: in _generate
+    return super()._generate(strategy, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/root/rs-venv/lib/python3.12/site-packages/factory/base.py:468: in _generate
+    return step.build()
+           ^^^^^^^^^^^^
+/root/rs-venv/lib/python3.12/site-packages/factory/builder.py:274: in build
+    instance = self.factory_meta.instantiate(
+/root/rs-venv/lib/python3.12/site-packages/factory/base.py:320: in instantiate
+    return self.factory._create(model, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/root/rs-venv/lib/python3.12/site-packages/factory/django.py:175: in _create
+    return manager.create(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/root/rs-venv/lib/python3.12/site-packages/django/db/models/manager.py:87: in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/root/rs-venv/lib/python3.12/site-packages/django/db/models/query.py:665: in create
+    obj.save(force_insert=True, using=self.db)
+src/oscar/apps/catalogue/abstract_models.py:639: in save
+    super().save(*args, **kwargs)
+/root/rs-venv/lib/python3.12/site-packages/django/db/models/base.py:902: in save
+    self.save_base(
+/root/rs-venv/lib/python3.12/site-packages/django/db/models/base.py:1023: in save_base
+    post_save.send(
+/root/rs-venv/lib/python3.12/site-packages/django/dispatch/dispatcher.py:189: in send
+    response = receiver(signal=self, sender=sender, **named)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/root/rs-venv/lib/python3.12/site-packages/haystack/signals.py:49: in handle_save
+    index.update_object(instance, using=using)
+/root/rs-venv/lib/python3.12/site-packages/haystack/indexes.py:324: in update_object
+    backend.update(self, [instance])
+/root/rs-venv/lib/python3.12/site-packages/haystack/backends/whoosh_backend.py:293: in update
+    writer.commit()
+/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py:1037: in commit
+    self.writer.commit(*args, **kwargs)
+/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py:932: in commit
+    self._commit_toc(finalsegments)
+/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py:879: in _commit_toc
+    toc.write(self.storage, self.indexname)
+/root/rs-venv/lib/python3.12/site-packages/whoosh/index.py:709: in write
+    storage.rename_file(tempfilename, tocfilename, safe=True)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = FileStorage('/dev/shm/rs/oscar/tests/whoosh_index')
+oldname = '_MAIN_19.toc.1796058967.4482605', newname = '_MAIN_19.toc'
+safe = True
+
+    def rename_file(self, oldname, newname, safe=False):
+        if self.readonly:
+            raise ReadOnlyError
+    
+        if os.path.exists(self._fpath(newname)):
+            if safe:
+                raise NameError("File %r exists" % newname)
+            else:
+                os.remove(self._fpath(newname))
+>       os.rename(self._fpath(oldname), self._fpath(newname))
+E       FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/rs/oscar/tests/whoosh_index/_MAIN_19.toc.1796058967.4482605' -> '/dev/shm/rs/oscar/tests/whoosh_index/_MAIN_19.toc'
+
+/root/rs-venv/lib/python3.12/site-packages/whoosh/filedb/filestore.py:555: FileNotFoundError
+____ ThankYouViewTestCase.test_analytics_event_triggered_only_on_first_view ____
+[gw1] linux -- Python 3.12.3 /root/rs-venv/bin/python
+
+self = <tests.integration.checkout.test_views.ThankYouViewTestCase testMethod=test_analytics_event_triggered_only_on_first_view>
+
+    def test_analytics_event_triggered_only_on_first_view(self):
+        with self.settings(OSCAR_ALLOW_ANON_CHECKOUT=True):
+            url = reverse("checkout:thank-you")
+            order = OrderFactory()
+            session = self.client.session
+            # Put the order ID in the session, mimicking a completed order,
+            # so that we can reach the thank you page.
+            session["checkout_order_id"] = order.pk
+            session.save()
+    
+            r1 = self.client.get(url, follow=True)
+>           self.assertTrue(r1.context["send_analytics_event"])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/integration/checkout/test_views.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = [[{'True': True, 'False': False, 'None': None}, {'csrf_token': <SimpleLazyObject: 'B1SWT9DXRREIT7EXvCnrzi9zCxTxaCVz68L...id': 'id_registration-redirect_url'}, 'template_name': 'django/forms/widgets/hidden.html', 'type': 'hidden'}}, {}, {}]]
+key = 'send_analytics_event'
+
+    def __getitem__(self, key):
+        if isinstance(key, str):
+            for subcontext in self:
+                if key in subcontext:
+                    return subcontext[key]
+>           raise KeyError(key)
+E           KeyError: 'send_analytics_event'
+
+/root/rs-venv/lib/python3.12/site-packages/django/test/utils.py:84: KeyError
+__________ ThankYouViewTestCase.test_missing_order_id_in_the_session ___________
+[gw1] linux -- Python 3.12.3 /root/rs-venv/bin/python
+
+self = <tests.integration.checkout.test_views.ThankYouViewTestCase testMethod=test_missing_order_id_in_the_session>
+
+    def test_missing_order_id_in_the_session(self):
+        with self.settings(OSCAR_ALLOW_ANON_CHECKOUT=True):
+            url = reverse("checkout:thank-you")
+            response = self.app.get(url)
+            self.assertIsRedirect(response)
+>           self.assertRedirectsTo(response, "catalogue:index")
+
+tests/integration/checkout/test_views.py:32: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/oscar/test/testcases.py:94: in assertRedirectsTo
+    self.assertEqual(reverse(url_name, kwargs=kwargs), location)
+E   AssertionError: '/catalogue/' != '/accounts/login/?next=/checkout/thank-you/'
+E   - /catalogue/
+E   + /accounts/login/?next=/checkout/thank-you/
+_ ThankYouViewTestCase.test_order_id_in_the_session_is_for_a_non_existent_order _
+[gw0] linux -- Python 3.12.3 /root/rs-venv/bin/python
+
+self = <tests.integration.checkout.test_views.ThankYouViewTestCase testMethod=test_order_id_in_the_session_is_for_a_non_existent_order>
+
+    def test_order_id_in_the_session_is_for_a_non_existent_order(self):
+        with self.settings(OSCAR_ALLOW_ANON_CHECKOUT=True):
+            session = self.client.session
+            # Put the order ID in the session, mimicking an order that no longer
+            # exists, so that we can be redirected to the home page.
+            session["checkout_order_id"] = 0
+            session.save()
+    
+            response = self.client.get(reverse("checkout:thank-you"))
+>           self.assertRedirects(response, reverse("catalogue:index"))
+E           AssertionError: '/accounts/login/?next=%2Fcheckout%2Fthank-you%2F' != '/catalogue/'
+E           - /accounts/login/?next=%2Fcheckout%2Fthank-you%2F
+E           + /catalogue/
+E            : Response redirected to '/accounts/login/?next=/checkout/thank-you/', expected '/catalogue/': Expected '/accounts/login/?next=/checkout/thank-you/' to equal '/catalogue/'.
+
+tests/integration/checkout/test_views.py:43: AssertionError
+_ TestCategoryFactory.test_updating_subtree_slugs_when_moving_category_to_new_parent _
+[gw28] linux -- Python 3.12.3 /root/rs-venv/bin/python
+
+self = <tests.integration.catalogue.test_category.TestCategoryFactory testMethod=test_updating_subtree_slugs_when_moving_category_to_new_parent>
+
+    def test_updating_subtree_slugs_when_moving_category_to_new_parent(self):
+        trail = "A > B > C"
+        create_from_breadcrumbs(trail)
+        trail = "A > B > D"
+        create_from_breadcrumbs(trail)
+        trail = "A > E > F"
+        create_from_breadcrumbs(trail)
+        trail = "A > E > G"
+        create_from_breadcrumbs(trail)
+    
+        trail = "T"
+        target = create_from_breadcrumbs(trail)
+        category = Category.objects.get(name="A")
+    
+        category.move(target, pos="first-child")
+    
+        c1 = Category.objects.get(name="A")
+        self.assertEqual(c1.full_slug, "t/a")
+        self.assertEqual(c1.full_name, "T > A")
+    
+        child = Category.objects.get(name="F")
+>       self.assertEqual(child.full_slug, "t/a/e/f")
+E       AssertionError: 'books/factual/popular-science/f' != 't/a/e/f'
+E       - books/factual/popular-science/f
+E       + t/a/e/f
+
+tests/integration/catalogue/test_category.py:171: AssertionError
+________________ TestConcurrentOrderPlacement.test_single_usage ________________
+[gw29] linux -- Python 3.12.3 /root/rs-venv/bin/python
+
+self = <tests.integration.order.test_creator.TestConcurrentOrderPlacement testMethod=test_single_usage>
+
+    def test_single_usage(self):
+        user = AnonymousUser()
+        creator = OrderCreator()
+        product = factories.ProductFactory(stockrecords__num_in_stock=1000)
+    
+        # Make the order creator a bit more slow too reliable trigger
+        # concurrency issues
+        org_create_order_model = OrderCreator.create_order_model
+    
+        def new_create_order_model(*args, **kwargs):
+            time.sleep(0.5)
+            return org_create_order_model(creator, *args, **kwargs)
+    
+        creator.create_order_model = new_create_order_model
+    
+        # Start 5 threads to place an order concurrently
+        def worker():
+            order_number = threading.current_thread().name
+    
+            basket = factories.BasketFactory()
+            basket.add_product(product)
+            surcharges = SurchargeApplicator().get_applicable_surcharges(basket)
+    
+            place_order(
+                creator,
+                surcharges=surcharges,
+                basket=basket,
+                order_number=order_number,
+                user=user,
+            )
+    
+        exceptions = run_concurrently(worker, num_threads=5)
+    
+>       assert all(isinstance(x, ValueError) for x in exceptions), exceptions
+E       AssertionError: [OperationalError('database table is locked'), OperationalError('database table is locked')]
+E       assert False
+E        +  where False = all(<generator object TestConcurrentOrderPlacement.test_single_usage.<locals>.<genexpr> at 0x7888413afbc0>)
+
+tests/integration/order/test_creator.py:518: AssertionError
+_____________________ TestThumbnailer.test_sorl_thumbnail ______________________
+[gw23] linux -- Python 3.12.3 /root/rs-venv/bin/python
+
+self = <tests.unit.core.test_thumbnails.TestThumbnailer testMethod=test_sorl_thumbnail>
+
+    @override_settings(
+        OSCAR_THUMBNAILER="oscar.core.thumbnails.SorlThumbnail",
+    )
+    def test_sorl_thumbnail(self):
+>       self._test_thumbnailer()
+
+tests/unit/core/test_thumbnails.py:25: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/unit/core/test_thumbnails.py:17: in _test_thumbnailer
+    self.create_product_images(qty=images_qty)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tests.unit.core.test_thumbnails.TestThumbnailer testMethod=test_sorl_thumbnail>
+qty = 5, product = None
+
+    def create_product_images(self, qty=2, product=None):
+        self._test_images_folder_is_empty()
+    
+        kwargs = {}
+        if product is not None:
+            kwargs["product"] = product
+        self.images = ProductImageFactory.create_batch(qty, **kwargs)
+    
+        file_names = os.listdir(FULL_PATH_TO_IMAGES_FOLDER)
+>       assert len(file_names) == qty  # New images added.
+               ^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError
+
+src/oscar/test/utils.py:79: AssertionError
+____________ TestConcurrentOrderPlacement.test_voucher_single_usage ____________
+[gw4] linux -- Python 3.12.3 /root/rs-venv/bin/python
+
+self = <tests.integration.order.test_creator.TestConcurrentOrderPlacement testMethod=test_voucher_single_usage>
+
+    def test_voucher_single_usage(self):
+        user = AnonymousUser()
+        creator = OrderCreator()
+        product = factories.ProductFactory()
+        voucher = factories.VoucherFactory(usage=Voucher.SINGLE_USE)
+        voucher.offers.add(factories.create_offer(offer_type="Voucher"))
+    
+        # Make the order creator a bit more slow too reliable trigger
+        # concurrency issues
+        org_create_order_model = OrderCreator.create_order_model
+    
+        def new_create_order_model(*args, **kwargs):
+            time.sleep(0.5)
+            return org_create_order_model(creator, *args, **kwargs)
+    
+        creator.create_order_model = new_create_order_model
+    
+        org_record_voucher_usage = OrderCreator.record_voucher_usage
+    
+        def record_voucher_usage(*args, **kwargs):
+            time.sleep(0.5)
+            return org_record_voucher_usage(creator, *args, **kwargs)
+    
+        creator.record_voucher_usage = record_voucher_usage
+    
+        # Start 5 threads to place an order concurrently
+        def worker():
+            order_number = threading.current_thread().name
+    
+            basket = factories.BasketFactory()
+            basket.add_product(product)
+            basket.vouchers.add(voucher)
+    
+            surcharges = SurchargeApplicator().get_applicable_surcharges(basket)
+            place_order(
+                creator,
+                surcharges=surcharges,
+                basket=basket,
+                order_number=order_number,
+                user=user,
+            )
+    
+        exceptions = run_concurrently(worker, num_threads=5)
+    
+        voucher.refresh_from_db()
+>       assert all(isinstance(x, ValueError) for x in exceptions), exceptions
+E       AssertionError: [OperationalError('database table is locked'), OperationalError('database table is locked'), OperationalError('database table is locked'), OperationalError('database table is locked')]
+E       assert False
+E        +  where False = all(<generator object TestConcurrentOrderPlacement.test_voucher_single_usage.<locals>.<genexpr> at 0x740d415d83c0>)
+
+tests/integration/order/test_creator.py:570: AssertionError
+=============================== warnings summary ===============================
+../../../../root/rs-venv/lib/python3.12/site-packages/webob/compat.py:5: 33 warnings
+  /root/rs-venv/lib/python3.12/site-packages/webob/compat.py:5: DeprecationWarning: 'cgi' is deprecated and slated for removal in Python 3.13
+    from cgi import parse_header
+
+tests/functional/customer/test_notification.py: 4 warnings
+tests/functional/customer/test_emails.py: 12 warnings
+tests/functional/dashboard/test_communication.py: 2 warnings
+tests/functional/dashboard/test_user.py: 211 warnings
+tests/functional/customer/test_alert.py: 17 warnings
+tests/functional/customer/test_auth.py: 1 warning
+tests/integration/address/test_models.py: 22 warnings
+tests/integration/basket/test_views.py: 2 warnings
+tests/functional/catalogue/test_review.py: 2 warnings
+tests/functional/dashboard/test_dashboard.py: 2 warnings
+tests/functional/dashboard/test_review.py: 8 warnings
+tests/integration/address/test_forms.py: 1 warning
+tests/integration/core/test_decorator.py: 2 warnings
+tests/integration/catalogue/reviews/test_forms.py: 7 warnings
+tests/integration/dashboard/test_catalogue_bulk_actions.py: 28 warnings
+tests/integration/customer/test_alert.py: 1 warning
+tests/integration/customer/test_auth_backend.py: 2 warnings
+tests/integration/customer/test_custom_user_model.py: 2 warnings
+tests/integration/catalogue/reviews/test_models.py: 17 warnings
+tests/integration/checkout/test_mixins.py: 3 warnings
+tests/integration/communication/test_notification.py: 7 warnings
+tests/functional/checkout/test_guest_checkout.py: 1 warning
+tests/functional/test_basket.py: 2 warnings
+tests/functional/order/test_emails.py: 4 warnings
+tests/integration/dashboard/test_nav.py: 12 warnings
+tests/integration/offer/test_availability.py: 4 warnings
+tests/integration/dashboard/test_permissions.py: 1 warning
+tests/integration/offer/test_condition.py: 2 warnings
+tests/integration/offer/test_upsell_messages.py: 1 warning
+tests/integration/partner/test_dashboard_views.py: 1 warning
+tests/integration/dashboard/test_reviews.py: 40 warnings
+tests/integration/payment/test_models.py: 1 warning
+tests/integration/voucher/test_models.py: 5 warnings
+tests/unit/basket/test_offers.py: 2 warnings
+tests/unit/catalogue/test_views_reviews.py: 8 warnings
+tests/unit/customer/test_forms.py: 2 warnings
+tests/unit/dashboard/test_tables.py: 2 warnings
+tests/unit/templatetags/test_wishlist_tags.py: 1 warning
+  /root/rs-venv/lib/python3.12/site-packages/factory/django.py:182: DeprecationWarning: UserFactory._after_postgeneration will stop saving the instance after postgeneration hooks in the next major release.
+  If the save call is extraneous, set skip_postgeneration_save=True in the UserFactory.Meta.
+  To keep saving the instance, move the save call to your postgeneration hooks or override _after_postgeneration.
+    warnings.warn(
+
+tests/functional/customer/test_notification.py: 1 warning
+tests/functional/catalogue/test_catalogue.py: 10 warnings
+tests/functional/checkout/test_customer_checkout.py: 1 warning
+tests/functional/test_basket.py: 1 warning
+tests/integration/search/test_views.py: 4 warnings
+  /root/rs-venv/lib/python3.12/site-packages/haystack/backends/__init__.py:32: Warning: Whoosh does not handle query faceting.
+    return func(obj, query_string, *args, **kwargs)
+
+tests/functional/customer/test_notification.py: 1 warning
+tests/functional/customer/test_order_status.py: 1 warning
+tests/functional/checkout/test_customer_checkout.py: 51 warnings
+tests/functional/checkout/test_guest_checkout.py: 49 warnings
+tests/functional/basket/test_manipulation.py: 6 warnings
+tests/functional/catalogue/test_catalogue.py: 13 warnings
+tests/functional/customer/test_auth.py: 9 warnings
+tests/functional/customer/test_alert.py: 8 warnings
+tests/functional/customer/test_history.py: 3 warnings
+tests/functional/catalogue/test_review.py: 7 warnings
+tests/functional/test_basket.py: 23 warnings
+tests/integration/basket/test_views.py: 7 warnings
+tests/functional/wishlists/test_wishlists.py: 8 warnings
+tests/functional/test_offer.py: 3 warnings
+tests/functional/customer/test_profile.py: 2 warnings
+tests/integration/checkout/test_views.py: 2 warnings
+tests/functional/customer/test_wishlists.py: 1 warning
+tests/functional/checkout/test_session.py: 1 warning
+tests/integration/search/test_views.py: 2 warnings
+tests/integration/test_hidden_features.py: 4 warnings
+tests/unit/catalogue/test_views_reviews.py: 4 warnings
+tests/unit/customer/test_views.py: 1 warning
+  /root/rs-venv/lib/python3.12/site-packages/django/template/library.py:324: RemovedInTreebeard8Warning: Using Category.get_tree() is deprecated. Use Category.objects.get_tree() instead.
+    output = self.func(*resolved_args, **resolved_kwargs)
+
+tests/functional/dashboard/test_category.py: 6 warnings
+tests/integration/catalogue/test_category.py: 16 warnings
+tests/integration/partner/test_import.py: 11 warnings
+  /dev/shm/rs/oscar/src/oscar/apps/catalogue/categories.py:17: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    root = Category.add_root(name=name)
+
+tests/functional/dashboard/test_category.py: 22 warnings
+tests/functional/dashboard/test_product.py: 8 warnings
+tests/functional/checkout/test_guest_checkout.py: 45 warnings
+tests/functional/basket/test_manipulation.py: 6 warnings
+tests/functional/checkout/test_customer_checkout.py: 39 warnings
+tests/functional/dashboard/test_catalogue.py: 8 warnings
+tests/functional/catalogue/test_catalogue.py: 17 warnings
+tests/functional/dashboard/test_user.py: 8 warnings
+tests/integration/basket/test_utils.py: 18 warnings
+tests/integration/basket/test_models.py: 6 warnings
+tests/integration/basket/test_views.py: 2 warnings
+tests/functional/customer/test_alert.py: 2 warnings
+tests/functional/dashboard/test_review.py: 15 warnings
+tests/integration/catalogue/test_product_image.py: 2 warnings
+tests/integration/catalogue/test_attributes.py: 10 warnings
+tests/integration/catalogue/test_category.py: 137 warnings
+tests/integration/customer/test_custom_user_model.py: 1 warning
+tests/functional/test_basket.py: 2 warnings
+tests/integration/dashboard/test_catalogue_form.py: 1 warning
+tests/integration/dashboard/test_permissions.py: 6 warnings
+tests/integration/catalogue/test_product.py: 1 warning
+tests/integration/offer/test_absolute_benefit.py: 4 warnings
+tests/functional/checkout/test_session.py: 1 warning
+tests/integration/offer/test_condition.py: 1 warning
+tests/integration/offer/test_range.py: 21 warnings
+tests/integration/offer/test_upsell_messages.py: 1 warning
+tests/integration/offer/test_fixed_unit_benefit.py: 4 warnings
+tests/integration/order/test_event_handler.py: 9 warnings
+tests/integration/dashboard/test_reviews.py: 40 warnings
+tests/integration/partner/test_import.py: 22 warnings
+tests/integration/order/test_models.py: 2 warnings
+tests/integration/partner/test_strategy.py: 3 warnings
+tests/integration/partner/test_models.py: 3 warnings
+tests/integration/templatetags/test_oscar_thumbnail.py: 14 warnings
+tests/integration/basket/test_forms.py: 10 warnings
+tests/unit/catalogue/test_models.py: 6 warnings
+tests/unit/core/test_thumbnails.py: 10 warnings
+tests/unit/catalogue/test_product_attributes.py: 21 warnings
+tests/unit/catalogue/test_managers.py: 286 warnings
+tests/unit/templatetags/test_wishlist_tags.py: 2 warnings
+tests/integration/order/test_creator.py: 2 warnings
+tests/integration/shipping/test_model_method.py: 2 warnings
+tests/integration/dashboard/test_offer_views.py: 30 warnings
+  /dev/shm/rs/oscar/src/oscar/apps/catalogue/abstract_models.py:260: RemovedInTreebeard8Warning: Using Category.get_tree() is deprecated. Use Category.objects.get_tree() instead.
+    self.get_descendants_and_self().update(
+
+tests/functional/dashboard/test_category.py: 12 warnings
+tests/integration/catalogue/test_category.py: 140 warnings
+tests/integration/partner/test_import.py: 110 warnings
+  /dev/shm/rs/oscar/src/oscar/apps/catalogue/categories.py:27: RemovedInTreebeard8Warning: Using Category.get_children() is deprecated. Use Category.objects.get_children() instead.
+    child = parent.get_children().get(name=name)
+
+tests/functional/dashboard/test_category.py: 12 warnings
+tests/integration/catalogue/test_category.py: 100 warnings
+tests/integration/partner/test_import.py: 11 warnings
+  /dev/shm/rs/oscar/src/oscar/apps/catalogue/categories.py:29: RemovedInTreebeard8Warning: Using Category.add_child() is deprecated. Use Category.objects.add_child(target) instead.
+    child = parent.add_child(name=name)
+
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_handles_invalid_form_gracefully
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_redirects_to_main_dashboard_after_creating_top_level_category
+tests/functional/dashboard/test_catalogue.py::TestCatalogueViews::test_exist
+tests/integration/dashboard/test_permissions.py::CatalogueDashboardAccessTest::test_view_access_restrictions
+  /root/rs-venv/lib/python3.12/site-packages/django/views/generic/list.py:158: RemovedInTreebeard8Warning: Using Category.get_root_nodes() is deprecated. Use Category.objects.get_root_nodes() instead.
+    self.object_list = self.get_queryset()
+
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_handles_invalid_form_gracefully
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_name_filter
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_redirects_to_main_dashboard_after_creating_top_level_category
+tests/functional/dashboard/test_catalogue.py::TestCatalogueViews::test_exist
+tests/integration/dashboard/test_permissions.py::CatalogueDashboardAccessTest::test_view_access_restrictions
+  /root/rs-venv/lib/python3.12/site-packages/django/views/generic/list.py:178: RemovedInTreebeard8Warning: Using Category.get_root_nodes() is deprecated. Use Category.objects.get_root_nodes() instead.
+    context = self.get_context_data()
+
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_handles_invalid_form_gracefully
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_name_filter
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_redirects_to_main_dashboard_after_creating_top_level_category
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_redirects_to_main_dashboard_after_creating_top_level_category
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_redirects_to_parent_list_after_creating_child_category
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_redirects_to_parent_list_after_creating_child_category
+tests/integration/dashboard/test_permissions.py::CatalogueDashboardAccessTest::test_view_access_restrictions
+tests/integration/dashboard/test_permissions.py::CatalogueDashboardAccessTest::test_view_access_restrictions
+tests/integration/dashboard/test_permissions.py::CatalogueDashboardAccessTest::test_view_access_restrictions
+  /dev/shm/rs/oscar/src/oscar/apps/catalogue/abstract_models.py:344: RemovedInTreebeard8Warning: Using Category.get_children_count() is deprecated. Use Category.objects.get_children_count() instead.
+    return self.get_children_count()
+
+tests/functional/dashboard/test_category.py: 12 warnings
+tests/integration/dashboard/test_permissions.py: 6 warnings
+tests/integration/catalogue/test_category.py: 1 warning
+  /dev/shm/rs/oscar/src/oscar/apps/catalogue/abstract_models.py:341: RemovedInTreebeard8Warning: Using Category.get_children() is deprecated. Use Category.objects.get_children() instead.
+    return self.get_children().exists()
+
+tests/functional/dashboard/test_category.py: 10 warnings
+tests/integration/catalogue/test_category.py: 6 warnings
+  /dev/shm/rs/oscar/src/oscar/apps/catalogue/abstract_models.py:298: RemovedInTreebeard8Warning: Using Category.get_ancestors() is deprecated. Use Category.objects.get_ancestors() instead.
+    return list(self.get_ancestors()) + [self]
+
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_make_public
+  /dev/shm/rs/oscar/src/oscar/views/generic.py:144: RemovedInTreebeard8Warning: Using Category.get_root_nodes() is deprecated. Use Category.objects.get_root_nodes() instead.
+    self.get_queryset().filter(pk__in=posted_ids).values_list("pk", flat=True)
+
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_make_public
+  /dev/shm/rs/oscar/src/oscar/views/generic.py:179: RemovedInTreebeard8Warning: Using Category.get_root_nodes() is deprecated. Use Category.objects.get_root_nodes() instead.
+    return self.get_queryset().filter(pk__in=ids)
+
+tests/functional/dashboard/test_category.py: 3 warnings
+tests/functional/catalogue/test_catalogue.py: 1 warning
+tests/integration/catalogue/test_category.py: 8 warnings
+  /dev/shm/rs/oscar/src/oscar/apps/catalogue/abstract_models.py:213: RemovedInTreebeard8Warning: Using Category.get_parent() is deprecated. Use Category.objects.get_parent() instead.
+    parent_slug if parent_slug is not None else self.get_parent().full_slug
+
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_redirects_to_main_dashboard_after_creating_top_level_category
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_redirects_to_parent_list_after_creating_child_category
+  /dev/shm/rs/oscar/src/oscar/apps/dashboard/catalogue/views.py:906: RemovedInTreebeard8Warning: Using Category.get_parent() is deprecated. Use Category.objects.get_parent() instead.
+    parent = self.object.get_parent(update=True)
+
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_redirects_to_parent_list_after_creating_child_category
+tests/integration/dashboard/test_permissions.py::CatalogueDashboardAccessTest::test_view_access_restrictions
+  /dev/shm/rs/oscar/src/oscar/apps/dashboard/catalogue/views.py:894: RemovedInTreebeard8Warning: Using Category.get_children() is deprecated. Use Category.objects.get_children() instead.
+    return self.object.get_children()
+
+tests/functional/dashboard/test_category.py::TestCategoryDashboard::test_redirects_to_parent_list_after_creating_child_category
+tests/integration/dashboard/test_permissions.py::CatalogueDashboardAccessTest::test_view_access_restrictions
+  /dev/shm/rs/oscar/src/oscar/apps/dashboard/catalogue/views.py:899: RemovedInTreebeard8Warning: Using Category.get_children() is deprecated. Use Category.objects.get_children() instead.
+    ctx["child_categories"] = self.object.get_children()
+
+tests/functional/dashboard/test_product.py: 5 warnings
+tests/functional/checkout/test_guest_checkout.py: 84 warnings
+tests/functional/basket/test_manipulation.py: 5 warnings
+tests/functional/dashboard/test_catalogue.py: 21 warnings
+tests/functional/checkout/test_customer_checkout.py: 73 warnings
+tests/functional/dashboard/test_user.py: 8 warnings
+tests/functional/dashboard/test_order.py: 2 warnings
+tests/integration/basket/test_utils.py: 18 warnings
+tests/integration/basket/test_models.py: 6 warnings
+tests/integration/basket/test_views.py: 4 warnings
+tests/functional/customer/test_alert.py: 2 warnings
+tests/integration/catalogue/test_product_image.py: 2 warnings
+tests/integration/catalogue/test_attributes.py: 10 warnings
+tests/integration/customer/test_custom_user_model.py: 1 warning
+tests/integration/dashboard/test_catalogue_bulk_actions.py: 16 warnings
+tests/functional/test_basket.py: 2 warnings
+tests/integration/dashboard/test_catalogue_form.py: 1 warning
+tests/integration/dashboard/test_permissions.py: 5 warnings
+tests/integration/catalogue/test_product.py: 2 warnings
+tests/integration/offer/test_absolute_benefit.py: 4 warnings
+tests/functional/checkout/test_session.py: 2 warnings
+tests/integration/offer/test_condition.py: 1 warning
+tests/integration/offer/test_upsell_messages.py: 1 warning
+tests/integration/offer/test_fixed_unit_benefit.py: 4 warnings
+tests/integration/partner/test_dashboard_views.py: 1 warning
+tests/integration/order/test_event_handler.py: 9 warnings
+tests/integration/order/test_models.py: 2 warnings
+tests/integration/partner/test_strategy.py: 3 warnings
+tests/integration/partner/test_models.py: 3 warnings
+tests/integration/basket/test_forms.py: 10 warnings
+tests/unit/catalogue/test_models.py: 6 warnings
+tests/unit/catalogue/test_product_attributes.py: 21 warnings
+tests/unit/catalogue/test_managers.py: 2 warnings
+tests/unit/templatetags/test_wishlist_tags.py: 2 warnings
+tests/integration/order/test_creator.py: 2 warnings
+tests/integration/shipping/test_model_method.py: 2 warnings
+tests/integration/dashboard/test_offer_views.py: 30 warnings
+  /root/rs-venv/lib/python3.12/site-packages/factory/django.py:182: DeprecationWarning: PartnerFactory._after_postgeneration will stop saving the instance after postgeneration hooks in the next major release.
+  If the save call is extraneous, set skip_postgeneration_save=True in the PartnerFactory.Meta.
+  To keep saving the instance, move the save call to your postgeneration hooks or override _after_postgeneration.
+    warnings.warn(
+
+tests/functional/dashboard/test_product.py: 6 warnings
+tests/functional/checkout/test_guest_checkout.py: 45 warnings
+tests/functional/basket/test_manipulation.py: 6 warnings
+tests/functional/checkout/test_customer_checkout.py: 39 warnings
+tests/functional/dashboard/test_user.py: 8 warnings
+tests/integration/basket/test_utils.py: 18 warnings
+tests/integration/basket/test_models.py: 6 warnings
+tests/integration/basket/test_views.py: 2 warnings
+tests/functional/customer/test_alert.py: 2 warnings
+tests/functional/dashboard/test_review.py: 15 warnings
+tests/integration/catalogue/test_product_image.py: 2 warnings
+tests/integration/catalogue/test_attributes.py: 10 warnings
+tests/integration/customer/test_custom_user_model.py: 1 warning
+tests/functional/dashboard/test_catalogue.py: 1 warning
+tests/functional/test_basket.py: 2 warnings
+tests/integration/dashboard/test_catalogue_form.py: 1 warning
+tests/integration/dashboard/test_permissions.py: 5 warnings
+tests/integration/catalogue/test_product.py: 1 warning
+tests/integration/offer/test_absolute_benefit.py: 4 warnings
+tests/functional/checkout/test_session.py: 1 warning
+tests/integration/offer/test_condition.py: 1 warning
+tests/integration/offer/test_upsell_messages.py: 1 warning
+tests/integration/offer/test_fixed_unit_benefit.py: 4 warnings
+tests/integration/order/test_event_handler.py: 9 warnings
+tests/integration/dashboard/test_reviews.py: 40 warnings
+tests/integration/order/test_models.py: 2 warnings
+tests/integration/partner/test_strategy.py: 3 warnings
+tests/integration/partner/test_models.py: 3 warnings
+tests/integration/templatetags/test_oscar_thumbnail.py: 14 warnings
+tests/integration/basket/test_forms.py: 10 warnings
+tests/unit/catalogue/test_models.py: 6 warnings
+tests/unit/core/test_thumbnails.py: 10 warnings
+tests/unit/catalogue/test_product_attributes.py: 41 warnings
+tests/unit/catalogue/test_managers.py: 286 warnings
+tests/unit/templatetags/test_wishlist_tags.py: 2 warnings
+tests/integration/order/test_creator.py: 2 warnings
+tests/integration/shipping/test_model_method.py: 2 warnings
+tests/integration/dashboard/test_offer_views.py: 30 warnings
+  /root/rs-venv/lib/python3.12/site-packages/factory/django.py:182: DeprecationWarning: ProductFactory._after_postgeneration will stop saving the instance after postgeneration hooks in the next major release.
+  If the save call is extraneous, set skip_postgeneration_save=True in the ProductFactory.Meta.
+  To keep saving the instance, move the save call to your postgeneration hooks or override _after_postgeneration.
+    warnings.warn(
+
+tests/functional/dashboard/test_catalogue.py::TestANonStaffUser::test_can_delete_a_standalone_product
+tests/functional/dashboard/test_catalogue.py::TestAStaffUser::test_can_delete_a_standalone_product
+  /dev/shm/rs/oscar/tests/functional/dashboard/test_catalogue.py:238: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    category = Category.add_root(name="Test Category")
+
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_browsable_contains_public_child
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_browsable_hides_public_child
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_browsing_works
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_enforces_canonical_url
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_child
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_off
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_on
+  /dev/shm/rs/oscar/tests/functional/catalogue/test_catalogue.py:138: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    self.category = Category.add_root(name="Products")
+
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_browsable_contains_public_child
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_on
+  /dev/shm/rs/oscar/tests/functional/catalogue/test_catalogue.py:160: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    category = Category.add_root(name="Barfoos", is_public=True)
+
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_browsable_contains_public_child
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_browsing_works
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_child
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_on
+  /dev/shm/rs/oscar/src/oscar/apps/search/views/catalogue.py:90: RemovedInTreebeard8Warning: Using Category.get_tree() is deprecated. Use Category.objects.get_tree() instead.
+    kwargs["categories"] = self.category.get_descendants_and_self()
+
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_browsable_contains_public_child
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_browsing_works
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_child
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_on
+  /root/rs-venv/lib/python3.12/site-packages/django/template/base.py:927: RemovedInTreebeard8Warning: Using Category.get_ancestors() is deprecated. Use Category.objects.get_ancestors() instead.
+    current = current()
+
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_browsable_contains_public_child
+  /dev/shm/rs/oscar/tests/functional/catalogue/test_catalogue.py:168: RemovedInTreebeard8Warning: Using Category.add_child() is deprecated. Use Category.objects.add_child(target) instead.
+    child = cat.add_child(name="Koe", is_public=True)
+
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_browsable_hides_public_child
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_child
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_off
+  /dev/shm/rs/oscar/tests/functional/catalogue/test_catalogue.py:154: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    category = Category.add_root(name="Foobars", is_public=False)
+
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_browsable_hides_public_child
+  /dev/shm/rs/oscar/tests/functional/catalogue/test_catalogue.py:178: RemovedInTreebeard8Warning: Using Category.add_child() is deprecated. Use Category.objects.add_child(target) instead.
+    child = cat.add_child(name="Koe", is_public=True)
+
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_child
+  /dev/shm/rs/oscar/tests/functional/catalogue/test_catalogue.py:183: RemovedInTreebeard8Warning: Using Category.add_child() is deprecated. Use Category.objects.add_child(target) instead.
+    child = cat.add_child(name="Koe", is_public=True)
+
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_off
+  /usr/lib/python3.12/unittest/case.py:690: DeprecationWarning: It is deprecated to return a value that is not None from a test case (<bound method TestProductCategoryView.test_is_public_off of <tests.functional.catalogue.test_catalogue.TestProductCategoryView testMethod=test_is_public_off>>)
+    return self.run(*args, **kwds)
+
+tests/functional/catalogue/test_catalogue.py::TestProductCategoryView::test_is_public_on
+  /usr/lib/python3.12/unittest/case.py:690: DeprecationWarning: It is deprecated to return a value that is not None from a test case (<bound method TestProductCategoryView.test_is_public_on of <tests.functional.catalogue.test_catalogue.TestProductCategoryView testMethod=test_is_public_on>>)
+    return self.run(*args, **kwds)
+
+tests/functional/dashboard/test_offer.py: 20 warnings
+tests/integration/dashboard/test_offer_views.py: 1 warning
+tests/integration/dashboard/test_permissions.py: 1 warning
+  /root/rs-venv/lib/python3.12/site-packages/django/views/generic/list.py:91: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'oscar.apps.offer.models.ConditionalOffer'> QuerySet.
+    return self.paginator_class(
+
+tests/integration/basket/test_forms.py: 10 warnings
+tests/integration/basket/test_utils.py: 31 warnings
+tests/functional/test_offer.py: 3 warnings
+tests/integration/basket/test_views.py: 2 warnings
+tests/integration/dashboard/test_offer_views.py: 123 warnings
+tests/integration/dashboard/test_permissions.py: 5 warnings
+tests/integration/dashboard/test_voucher_views.py: 80 warnings
+tests/integration/offer/test_benefit.py: 2 warnings
+tests/integration/offer/test_condition.py: 39 warnings
+tests/integration/offer/test_absolute_benefit.py: 5 warnings
+tests/integration/offer/test_conditionaloffer_delete.py: 4 warnings
+tests/integration/offer/test_applicator.py: 4 warnings
+tests/integration/offer/test_offer.py: 4 warnings
+tests/integration/offer/test_status.py: 4 warnings
+tests/integration/offer/test_multibuy_benefit.py: 1 warning
+tests/integration/offer/test_upsell_messages.py: 1 warning
+tests/integration/offer/test_forms.py: 4 warnings
+tests/integration/offer/test_results.py: 4 warnings
+tests/integration/offer/test_fixed_unit_benefit.py: 4 warnings
+tests/integration/voucher/test_forms.py: 13 warnings
+tests/integration/voucher/test_models.py: 9 warnings
+tests/unit/offer/test_reports.py: 2 warnings
+tests/integration/dashboard/test_voucher_form.py: 3 warnings
+  /root/rs-venv/lib/python3.12/site-packages/factory/django.py:182: DeprecationWarning: RangeFactory._after_postgeneration will stop saving the instance after postgeneration hooks in the next major release.
+  If the save call is extraneous, set skip_postgeneration_save=True in the RangeFactory.Meta.
+  To keep saving the instance, move the save call to your postgeneration hooks or override _after_postgeneration.
+    warnings.warn(
+
+tests/integration/basket/test_utils.py: 9 warnings
+tests/integration/basket/test_models.py: 6 warnings
+tests/integration/checkout/test_views.py: 1 warning
+tests/integration/basket/test_report.py: 68 warnings
+tests/functional/test_basket.py: 3 warnings
+tests/integration/dashboard/test_permissions.py: 1 warning
+tests/integration/offer/test_applicator.py: 4 warnings
+tests/integration/order/test_models.py: 5 warnings
+tests/integration/basket/test_forms.py: 3 warnings
+tests/integration/voucher/test_models.py: 4 warnings
+tests/integration/order/test_creator.py: 7 warnings
+tests/integration/shipping/test_model_method.py: 2 warnings
+  /root/rs-venv/lib/python3.12/site-packages/factory/django.py:182: DeprecationWarning: BasketFactory._after_postgeneration will stop saving the instance after postgeneration hooks in the next major release.
+  If the save call is extraneous, set skip_postgeneration_save=True in the BasketFactory.Meta.
+  To keep saving the instance, move the save call to your postgeneration hooks or override _after_postgeneration.
+    warnings.warn(
+
+tests/functional/catalogue/test_catalogue.py::TestProductDetailView::test_does_not_go_into_redirect_loop_with_unicode_slug
+  /usr/lib/python3.12/http/cookiejar.py:1629: UserWarning: http.cookiejar bug!
+  Traceback (most recent call last):
+    File "/usr/lib/python3.12/http/cookiejar.py", line 1626, in make_cookies
+      ns_cookies = self._cookies_from_attrs_set(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/usr/lib/python3.12/http/cookiejar.py", line 1583, in _cookies_from_attrs_set
+      cookie = self._cookie_from_cookie_tuple(tup, request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/usr/lib/python3.12/http/cookiejar.py", line 1532, in _cookie_from_cookie_tuple
+      req_host, erhn = eff_request_host(request)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/usr/lib/python3.12/http/cookiejar.py", line 642, in eff_request_host
+      erhn = req_host = request_host(request)
+                        ^^^^^^^^^^^^^^^^^^^^^
+    File "/usr/lib/python3.12/http/cookiejar.py", line 627, in request_host
+      url = request.get_full_url()
+            ^^^^^^^^^^^^^^^^^^^^^^
+    File "/root/rs-venv/lib/python3.12/site-packages/webtest/utils.py", line 125, in get_full_url
+      return self._request.url
+             ^^^^^^^^^^^^^^^^^
+    File "/root/rs-venv/lib/python3.12/site-packages/webob/request.py", line 497, in url
+      url = self.path_url
+            ^^^^^^^^^^^^^
+    File "/root/rs-venv/lib/python3.12/site-packages/webob/request.py", line 469, in path_url
+      bpath_info = bytes_(self.path_info, self.url_encoding)
+                          ^^^^^^^^^^^^^^
+    File "/root/rs-venv/lib/python3.12/site-packages/webob/descriptors.py", line 70, in fget
+      return req.encget(key, encattr=encattr)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/root/rs-venv/lib/python3.12/site-packages/webob/request.py", line 167, in encget
+      return bytes_(val, 'latin-1').decode(encoding)
+             ^^^^^^^^^^^^^^^^^^^^^^
+    File "/root/rs-venv/lib/python3.12/site-packages/webob/compat.py", line 33, in bytes_
+      return s.encode(encoding, errors)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  UnicodeEncodeError: 'latin-1' codec can't encode characters in position 11-14: ordinal not in range(256)
+  
+    _warn_unhandled_exception()
+
+tests/integration/catalogue/test_product_image.py::TestProductImages::test_thumbnails_deleted_sorl_thumbnail
+  /root/rs-venv/lib/python3.12/site-packages/_pytest/threadexception.py:54: PytestUnhandledThreadExceptionWarning: Exception in thread Thread-22
+  
+  Traceback (most recent call last):
+    File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+      self.run()
+    File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 1015, in run
+      writer.commit(*self.commitargs, **self.commitkwargs)
+    File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 927, in commit
+      finalsegments.append(self._finalize_segment())
+                           ^^^^^^^^^^^^^^^^^^^^^^^^
+    File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 870, in _finalize_segment
+      self._assemble_segment()
+    File "/root/rs-venv/lib/python3.12/site-packages/whoosh/writing.py", line 852, in _assemble_segment
+      newsegment.create_compound_file(self.storage)
+    File "/root/rs-venv/lib/python3.12/site-packages/whoosh/codec/base.py", line 562, in create_compound_file
+      CompoundStorage.assemble(cfile, storage, segfiles)
+    File "/root/rs-venv/lib/python3.12/site-packages/whoosh/filedb/compound.py", line 163, in assemble
+      length = store.file_length(name)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+    File "/root/rs-venv/lib/python3.12/site-packages/whoosh/filedb/filestore.py", line 538, in file_length
+      return os.path.getsize(self._fpath(name))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "<frozen genericpath>", line 62, in getsize
+  FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/rs/oscar/tests/whoosh_index/MAIN_w7tj5dtat1cn1hij.title_exact.col'
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnhandledThreadExceptionWarning(msg))
+
+tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_when_moving_category_to_new_sibling
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:191: RemovedInTreebeard8Warning: Using Category.move() is deprecated. Use Category.objects.move() instead.
+    category.move(target, pos="right")
+
+tests/integration/catalogue/test_category.py::TestCategoryTemplateTags::test_all_categories
+tests/integration/catalogue/test_category.py::TestCategoryTemplateTags::test_categories_depth
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:268: RemovedInTreebeard8Warning: Using Category.get_tree() is deprecated. Use Category.objects.get_tree() instead.
+    annotated_list = get_annotated_list(depth, parent)
+
+tests/integration/catalogue/test_category.py::TestCategoryTemplateTags::test_categories_depth_parent
+tests/integration/catalogue/test_category.py::TestCategoryTemplateTags::test_categories_parent
+  /dev/shm/rs/oscar/src/oscar/templatetags/category_tags.py:86: RemovedInTreebeard8Warning: Using Category.get_descendants() is deprecated. Use Category.objects.get_descendants() instead.
+    categories = parent.get_descendants()
+
+tests/integration/catalogue/test_category.py::TestCategoryTemplateTags::test_category_extra_info
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:238: RemovedInTreebeard8Warning: Using Category.get_tree() is deprecated. Use Category.objects.get_tree() instead.
+    annotated_list = get_annotated_list(depth=3)
+
+tests/integration/basket/test_views.py: 1 warning
+tests/integration/dashboard/test_voucher_views.py: 39 warnings
+tests/integration/dashboard/test_permissions.py: 1 warning
+tests/integration/voucher/test_forms.py: 2 warnings
+tests/integration/voucher/test_models.py: 4 warnings
+tests/integration/dashboard/test_voucher_form.py: 1 warning
+  /root/rs-venv/lib/python3.12/site-packages/factory/django.py:182: DeprecationWarning: VoucherSetFactory._after_postgeneration will stop saving the instance after postgeneration hooks in the next major release.
+  If the save call is extraneous, set skip_postgeneration_save=True in the VoucherSetFactory.Meta.
+  To keep saving the instance, move the save call to your postgeneration hooks or override _after_postgeneration.
+    warnings.warn(
+
+tests/integration/checkout/test_views.py: 1 warning
+tests/integration/dashboard/test_permissions.py: 1 warning
+tests/integration/order/test_models.py: 5 warnings
+tests/integration/voucher/test_models.py: 4 warnings
+  /root/rs-venv/lib/python3.12/site-packages/factory/django.py:182: DeprecationWarning: OrderFactory._after_postgeneration will stop saving the instance after postgeneration hooks in the next major release.
+  If the save call is extraneous, set skip_postgeneration_save=True in the OrderFactory.Meta.
+  To keep saving the instance, move the save call to your postgeneration hooks or override _after_postgeneration.
+    warnings.warn(
+
+tests/integration/dashboard/test_permissions.py::CatalogueDashboardAccessTest::test_view_access_restrictions
+  /dev/shm/rs/oscar/src/oscar/apps/dashboard/catalogue/views.py:963: RemovedInTreebeard8Warning: Using Category.get_parent() is deprecated. Use Category.objects.get_parent() instead.
+    ctx["parent"] = self.object.get_parent()
+
+tests/integration/catalogue/test_category.py::TestCategory::test_has_children_method
+tests/integration/catalogue/test_category.py::TestCategory::test_includes_parents_name_in_full_name
+tests/integration/catalogue/test_category.py::TestCategory::test_slugs_were_autogenerated
+tests/integration/catalogue/test_category.py::TestCategory::test_supplied_slug_is_not_altered
+tests/integration/catalogue/test_category.py::TestCategory::test_unicode_slug
+tests/integration/catalogue/test_category.py::TestCategory::test_url_caching
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:15: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    self.products = Category.add_root(name="Pröducts")
+
+tests/integration/catalogue/test_category.py::TestCategory::test_has_children_method
+tests/integration/catalogue/test_category.py::TestCategory::test_includes_parents_name_in_full_name
+tests/integration/catalogue/test_category.py::TestCategory::test_slugs_were_autogenerated
+tests/integration/catalogue/test_category.py::TestCategory::test_supplied_slug_is_not_altered
+tests/integration/catalogue/test_category.py::TestCategory::test_unicode_slug
+tests/integration/catalogue/test_category.py::TestCategory::test_url_caching
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:16: RemovedInTreebeard8Warning: Using Category.add_child() is deprecated. Use Category.objects.add_child(target) instead.
+    self.books = self.products.add_child(name="Bücher")
+
+tests/integration/catalogue/test_category.py::TestCategory::test_supplied_slug_is_not_altered
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:32: RemovedInTreebeard8Warning: Using Category.add_child() is deprecated. Use Category.objects.add_child(target) instead.
+    more_books = self.products.add_child(name=self.books.name, slug=self.books.slug)
+
+tests/integration/catalogue/test_category.py::TestCategory::test_unicode_slug
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:37: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    root_category = Category.add_root(name="Vins français")
+
+tests/integration/catalogue/test_category.py::TestCategory::test_unicode_slug
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:38: RemovedInTreebeard8Warning: Using Category.add_child() is deprecated. Use Category.objects.add_child(target) instead.
+    child_category = root_category.add_child(name="Château d'Yquem")
+
+tests/integration/catalogue/test_category.py::TestCategory::test_url_caching
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:54: RemovedInTreebeard8Warning: Using Category.add_child() is deprecated. Use Category.objects.add_child(target) instead.
+    category = self.products.add_child(name="Fromages français")
+
+tests/integration/catalogue/test_category.py::TestMovingACategory::test_fix_tree
+tests/integration/catalogue/test_category.py::TestMovingACategory::test_updates_instance_name
+tests/integration/catalogue/test_category.py::TestMovingACategory::test_updates_subtree_names
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:81: RemovedInTreebeard8Warning: Using Category.move() is deprecated. Use Category.objects.move() instead.
+    horror.move(programming)
+
+tests/integration/catalogue/test_category.py::TestMovingACategory::test_fix_tree
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:105: RemovedInTreebeard8Warning: Using Category.fix_tree() is deprecated. Use Category.objects.fix_tree() instead.
+    Category.fix_tree(fix_paths=True)
+
+tests/integration/catalogue/test_category.py::TestMovingACategory::test_fix_tree
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:105: RemovedInTreebeard8Warning: Using Category.get_root_nodes() is deprecated. Use Category.objects.get_root_nodes() instead.
+    Category.fix_tree(fix_paths=True)
+
+tests/integration/catalogue/test_category.py::TestCategoryFactory::test_can_create_multiple_categories
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:138: RemovedInTreebeard8Warning: Using Category.get_parent() is deprecated. Use Category.objects.get_parent() instead.
+    self.assertEqual(category.get_parent().name, "Factual")
+
+tests/integration/catalogue/test_category.py::TestCategoryFactory::test_can_create_parent_and_child_categories
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:125: RemovedInTreebeard8Warning: Using Category.get_parent() is deprecated. Use Category.objects.get_parent() instead.
+    self.assertEqual(category.get_parent().name, "Books")
+
+tests/integration/offer/test_range.py::TestWholeSiteRange::test_category_blacklisting_materialised
+tests/integration/offer/test_range.py::TestWholeSiteRange::test_whitelisting
+tests/integration/offer/test_range.py::TestWholeSiteRange::test_all_products_includes_child_products
+tests/integration/offer/test_range.py::TestWholeSiteRange::test_all_products_range
+tests/integration/offer/test_range.py::TestWholeSiteRange::test_blacklisting
+tests/integration/offer/test_range.py::TestWholeSiteRange::test_category_blacklisting
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:15: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    self.category = catalogue_models.Category.add_root(name="root")
+
+tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_slugs_when_moving_category_to_new_parent
+  /dev/shm/rs/oscar/tests/integration/catalogue/test_category.py:164: RemovedInTreebeard8Warning: Using Category.move() is deprecated. Use Category.objects.move() instead.
+    category.move(target, pos="first-child")
+
+tests/integration/offer/test_range.py::TestPartialRange::test_product_remove_from_range
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:235: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    included_category = catalogue_models.Category.add_root(name="root")
+
+tests/integration/offer/test_range.py::TestPartialRange::test_range_is_reordable
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:263: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    included_category = catalogue_models.Category.add_root(name="root")
+
+tests/integration/offer/test_range.py::TestPartialRange::test_categories_in_all_products
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:170: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    included_category = catalogue_models.Category.add_root(name="root")
+
+tests/integration/offer/test_range.py::TestParentRange::test_includes_all_children_when_parent_in_categories
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:98: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    included_category = catalogue_models.Category.add_root(name="root")
+
+tests/integration/offer/test_range.py::TestPartialRange::test_descendant_categories_in_all_products
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:191: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    parent_category = catalogue_models.Category.add_root(name="parent")
+
+tests/integration/offer/test_range.py::TestPartialRange::test_descendant_categories_in_all_products
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:192: RemovedInTreebeard8Warning: Using Category.add_child() is deprecated. Use Category.objects.add_child(target) instead.
+    child_category = parent_category.add_child(name="child")
+
+tests/integration/offer/test_range.py::TestPartialRange::test_descendant_categories_in_all_products
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:193: RemovedInTreebeard8Warning: Using Category.add_child() is deprecated. Use Category.objects.add_child(target) instead.
+    grand_child_category = child_category.add_child(name="grand-child")
+
+tests/integration/offer/test_range.py::TestRangeQuerySet::test_category
+tests/integration/offer/test_range.py::TestRangeQuerySet::test_category_materialized
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:344: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    parent_category = catalogue_models.Category.add_root(name="parent")
+
+tests/integration/offer/test_range.py::TestRangeQuerySet::test_category
+tests/integration/offer/test_range.py::TestRangeQuerySet::test_category_materialized
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:345: RemovedInTreebeard8Warning: Using Category.add_child() is deprecated. Use Category.objects.add_child(target) instead.
+    child_category = parent_category.add_child(name="child")
+
+tests/integration/offer/test_range.py::TestRangeQuerySet::test_category
+tests/integration/offer/test_range.py::TestRangeQuerySet::test_category_materialized
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:346: RemovedInTreebeard8Warning: Using Category.add_child() is deprecated. Use Category.objects.add_child(target) instead.
+    grand_child_category = child_category.add_child(name="grand-child")
+
+tests/integration/offer/test_range.py::TestPartialRange::test_product_duplicated_in_all_products
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:216: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    included_category1 = catalogue_models.Category.add_root(name="cat1")
+
+tests/integration/offer/test_range.py::TestPartialRange::test_product_duplicated_in_all_products
+  /dev/shm/rs/oscar/tests/integration/offer/test_range.py:217: RemovedInTreebeard8Warning: Using Category.add_root() is deprecated. Use Category.objects.add_root() instead.
+    included_category2 = catalogue_models.Category.add_root(name="cat2")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/functional/dashboard/test_range.py::RangeProductViewTest::test_exclude_skus_textarea_form_field
+FAILED tests/functional/catalogue/test_catalogue.py::TestProductListView::test_is_public_on
+FAILED tests/functional/checkout/test_customer_checkout.py::TestPaymentMethodView::test_check_basket_is_valid
+FAILED tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view
+FAILED tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session
+FAILED tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order
+FAILED tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_slugs_when_moving_category_to_new_parent
+FAILED tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_single_usage
+FAILED tests/unit/core/test_thumbnails.py::TestThumbnailer::test_sorl_thumbnail
+FAILED tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_voucher_single_usage
+10 failed, 1800 passed, 2 skipped, 3684 warnings, 104 subtests passed in 101.42s (0:01:41)

@@ -1,0 +1,5 @@
+B1__redact__rewrite                      13 failed, 335 passed, 578 warnings, 3637 errors in 47.43s  confirmed=48 new_upstream=48
+B1__typed__rewrite                       16 failed, 339 passed, 578 warnings, 3630 errors in 46.53s  confirmed=48 new_upstream=48
+B1__pseudo__rewrite                      5 failed, 350 passed, 578 warnings, 3630 errors in 47.79s  confirmed=55 new_upstream=55
+B2-union__pseudo__rewrite                  confirmed=0 new_upstream=0
+B2-secrets__redact__rewrite                confirmed=0 new_upstream=0

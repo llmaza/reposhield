@@ -1,0 +1,47 @@
+{
+ "B3 (dict filter)": {
+  "recall": 0.9679,
+  "precision": 0.9827,
+  "hn_fpr": 0.13,
+  "upstream_collateral": 1687,
+  "crit_entity_recall": 0.9613,
+  "person_recall": 0.941,
+  "llm_calls": 0
+ },
+ "no filter": {
+  "recall": 0.9685,
+  "precision": 0.9827,
+  "hn_fpr": 0.13,
+  "upstream_collateral": 4003,
+  "crit_entity_recall": 0.9613,
+  "person_recall": 0.941,
+  "llm_calls": 0
+ },
+ "LLM selective [0.3,0.9)": {
+  "recall": 0.9685,
+  "precision": 0.9827,
+  "hn_fpr": 0.13,
+  "upstream_collateral": 3984,
+  "crit_entity_recall": 0.9613,
+  "person_recall": 0.941,
+  "llm_calls": 196
+ },
+ "LLM all candidates": {
+  "recall": 0.9673,
+  "precision": 0.9827,
+  "hn_fpr": 0.109,
+  "upstream_collateral": 1599,
+  "crit_entity_recall": 0.959,
+  "person_recall": 0.941,
+  "llm_calls": 526
+ },
+ "dict + LLM selective": {
+  "recall": 0.9679,
+  "precision": 0.9827,
+  "hn_fpr": 0.13,
+  "upstream_collateral": 1672,
+  "crit_entity_recall": 0.9613,
+  "person_recall": 0.941,
+  "llm_calls": 174
+ }
+}

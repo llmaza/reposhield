@@ -1,0 +1,220 @@
+{
+ "config": "B2-union+guard__pseudo__rewrite",
+ "split": "test_d",
+ "detector": "B2-union+guard",
+ "policy": "pseudo",
+ "history": "rewrite",
+ "k_anon": null,
+ "detect_seconds": 0.03,
+ "pipeline_seconds": 502.19,
+ "n_spans": 12104,
+ "files_changed": 951,
+ "detection": {
+  "mention_recall": 0.8553113553113553,
+  "precision_injected_files": 0.5427960057061341,
+  "f1_injected_files": 0.6641258035580805,
+  "precision_all_files": 0.06310116086235489,
+  "entity_recall": 0.7411764705882353,
+  "critical_entity_recall": 0.7235955056179775,
+  "recall_by_category": {
+   "DIRECT": 0.8959136468774094,
+   "ORG": 0.49693251533742333,
+   "QUASI": 0.8873239436619719,
+   "SECRET": 0.8888888888888888
+  },
+  "recall_by_subtype": {
+   "AWS_KEY_ID": 1.0,
+   "AWS_SECRET": 1.0,
+   "CUSTOMER_ID": 0.152,
+   "CUSTOMER_ORG": 0.714,
+   "DATE_OF_BIRTH": 0.992,
+   "DB_URL_PASSWORD": 1.0,
+   "DJANGO_SECRET": 0.0,
+   "EMAIL": 0.985,
+   "GENERIC_TOKEN": 0.75,
+   "GITHUB_PAT": 1.0,
+   "IBAN": 1.0,
+   "INTERNAL_DOMAIN": 0.069,
+   "INTERNAL_HOST": 0.056,
+   "INTERNAL_URL": 0.0,
+   "JWT": 1.0,
+   "ORG_DOMAIN": 0.847,
+   "PASSWORD": 1.0,
+   "PAYMENT_CARD": 1.0,
+   "PERSON_NAME": 0.977,
+   "PHONE": 0.952,
+   "POSTCODE": 0.211,
+   "PRIVATE_KEY": 1.0,
+   "PROJECT_CODE": 0.5,
+   "SENDGRID": 1.0,
+   "SLACK_BOT": 0.0,
+   "SLACK_WEBHOOK": 0.667,
+   "STREET_ADDRESS": 1.0,
+   "STRIPE_LIVE": 1.0,
+   "VENDOR_ORG": 1.0
+  },
+  "hard_negative_fpr": 0.7021276595744681,
+  "spans": 12104,
+  "merged_spans": 12074,
+  "fp_spans_injected": 641,
+  "collateral_spans_upstream": 10658,
+  "tp_spans": 761
+ },
+ "privacy": {
+  "critical_leakage_rate": 0.319910514541387,
+  "blind_family_c_critical": null,
+  "blind_family_d_critical": "16/49",
+  "critical_leaked": 143,
+  "critical_total": 447,
+  "any_leakage_rate": 0.47738693467336685,
+  "leakage_by_category": {
+   "DIRECT": 0.33095238095238094,
+   "QUASI": 0.9672131147540983,
+   "SECRET": 0.14814814814814814,
+   "ORG": 0.8571428571428571
+  },
+  "leakage_by_subtype": {
+   "CUSTOMER_ID": "110/112",
+   "CUSTOMER_ORG": "2/3",
+   "DATE_OF_BIRTH": "109/111",
+   "DJANGO_SECRET": "1/1",
+   "EMAIL": "6/120",
+   "GENERIC_TOKEN": "1/2",
+   "INTERNAL_DOMAIN": "1/1",
+   "INTERNAL_HOST": "7/7",
+   "INTERNAL_URL": "9/9",
+   "ORG_DOMAIN": "3/6",
+   "PERSON_NAME": "15/120",
+   "PHONE": "8/24",
+   "POSTCODE": "9/11",
+   "PROJECT_CODE": "1/1",
+   "SLACK_BOT": "1/1",
+   "SLACK_WEBHOOK": "1/2",
+   "VENDOR_ORG": "1/1"
+  },
+  "leak_channels": {
+   "tree": 285,
+   "history": 285,
+   "report": 0
+  },
+  "history_only_leaked": "0/2",
+  "artifact_leakage_rate": 0.01384083044982699,
+  "files_with_critical_leak": 20,
+  "hard_negatives_preserved": 0.3333333333333333,
+  "git_history_present": true,
+  "leaked_examples": [
+   [
+    "CUSTOMER_ID",
+    "history"
+   ],
+   [
+    "CUSTOMER_ORG",
+    "history"
+   ],
+   [
+    "DATE_OF_BIRTH",
+    "history"
+   ],
+   [
+    "DJANGO_SECRET",
+    "history"
+   ],
+   [
+    "EMAIL",
+    "history"
+   ],
+   [
+    "GENERIC_TOKEN",
+    "history"
+   ],
+   [
+    "INTERNAL_DOMAIN",
+    "history"
+   ],
+   [
+    "INTERNAL_HOST",
+    "history"
+   ],
+   [
+    "INTERNAL_URL",
+    "history"
+   ],
+   [
+    "ORG_DOMAIN",
+    "history"
+   ],
+   [
+    "PERSON_NAME",
+    "history"
+   ],
+   [
+    "PHONE",
+    "history"
+   ],
+   [
+    "POSTCODE",
+    "history"
+   ],
+   [
+    "PROJECT_CODE",
+    "history"
+   ],
+   [
+    "SLACK_BOT",
+    "history"
+   ],
+   [
+    "SLACK_WEBHOOK",
+    "history"
+   ],
+   [
+    "VENDOR_ORG",
+    "history"
+   ]
+  ]
+ },
+ "consistency": {
+  "forms_with_multiple_mentions": 156,
+  "consistency_rate": 0.8717948717948718,
+  "replacement_collisions": 0
+ },
+ "static": {
+  "validity": {
+   "json": 0.9130434782608695,
+   "yaml": 1.0,
+   "python": 0.9226190476190477,
+   "toml": 1.0,
+   "csv": 0.25
+  },
+  "broken_files": [
+   "app.json",
+   "docs/source/conf.py",
+   "sandbox/apps/user/models.py",
+   "sandbox/fixtures/books.computers-in-fiction.csv",
+   "sandbox/fixtures/books.essential.csv",
+   "sandbox/fixtures/books.hacking.csv",
+   "sandbox/fixtures/orders.json",
+   "sandbox/settings.py",
+   "src/oscar/apps/address/abstract_models.py",
+   "src/oscar/apps/address/migrations/0001_initial.py",
+   "src/oscar/apps/basket/abstract_models.py",
+   "src/oscar/apps/basket/forms.py",
+   "src/oscar/apps/basket/middleware.py",
+   "src/oscar/apps/basket/reports.py",
+   "src/oscar/apps/basket/views.py",
+   "src/oscar/apps/catalogue/abstract_models.py",
+   "src/oscar/apps/catalogue/migrations/0001_initial.py",
+   "src/oscar/apps/catalogue/migrations/0010_auto_20170420_0439.py",
+   "src/oscar/apps/catalogue/migrations/0012_auto_20170609_1902.py",
+   "src/oscar/apps/catalogue/utils.py"
+  ],
+  "n_broken": 73
+ },
+ "company_tests": {
+  "passed": 0,
+  "failed": 0,
+  "failed_tests": [],
+  "pass_rate": 0.0,
+  "collect_error": true
+ }
+}

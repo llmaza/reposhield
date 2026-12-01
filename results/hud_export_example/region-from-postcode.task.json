@@ -1,0 +1,18 @@
+{
+ "description": "The regional mailing for Yorkshire went out empty. `customers_in_region` should select customers by the postcode on their address (e.g. mbecker lives at AB10 0NZ). Fix it.",
+ "base_ref": "main",
+ "test_path": "tests/integration/storefront_ext/hidden",
+ "test_patch": "--- /dev/null\n+++ b/tests/integration/storefront_ext/hidden/test_region_from_postcode.py\n@@ -0,0 +1,21 @@\n+from pathlib import Path\n+\n+import pytest\n+from django.core.management import call_command\n+\n+from storefront_ext import crm\n+\n+FIXTURE = Path(__file__).resolve().parents[4] / \"storefront_ext\" / \"fixtures\" / \"customers.json\"\n+\n+\n+@pytest.fixture\n+def customers(db):\n+    call_command(\"loaddata\", str(FIXTURE), verbosity=0)\n+\n+\n+def test_region_membership(customers):\n+    assert {u.username for u in crm.customers_in_region(\"Yorkshire\")} == {'eowen', 'kgoodwin', 'msavage'}\n+\n+\n+def test_specific_customer_in_region(customers):\n+    assert \"mbecker\" in {u.username for u in crm.customers_in_region(\"Scotland\")}\n",
+ "test_command": "PYTHONPATH=src:. DATABASE_ENGINE=django.db.backends.sqlite3 DATABASE_NAME=:memory: python -m pytest -q -p no:cacheprovider tests/integration/storefront_ext --junitxml={junit_path}",
+ "fail_to_pass": [
+  "tests/integration/storefront_ext/hidden/test_region_from_postcode.py::test_region_membership",
+  "tests/integration/storefront_ext/hidden/test_region_from_postcode.py::test_specific_customer_in_region"
+ ],
+ "pass_to_pass": "tests/integration/storefront_ext (excluding test_stored_address_hashes_are_current)",
+ "provenance": {
+  "sanitizer": "RepoShield",
+  "variant": "B3-LLM__pseudo",
+  "split": "dev",
+  "reward_validated": true
+ }
+}

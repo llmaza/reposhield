@@ -1,0 +1,5 @@
+B3-LLM-v4+base__redact__rewrite          R=0.999 P=0.995 HN=0.00 CLR=0.000 hist=0 py=0.9976 json=1.000 tests=0/2 cons=1.00 t=28.75s
+B3-LLM-v4+base__redact__rewrite          R=0.992 P=0.993 HN=0.09 CLR=0.002 hist=7 py=0.9976 json=1.000 tests=0/2 cons=1.00 t=40.65s
+B3-LLM-v4+base__redact__rewrite          R=0.994 P=0.985 HN=0.11 CLR=0.002 hist=2 py=0.9976 json=1.000 tests=0/2 cons=1.00 t=29.72s
+B3-LLM-v4+base__redact__rewrite          R=0.989 P=0.997 HN=0.00 CLR=0.002 hist=6 py=0.9976 json=1.000 tests=0/2 cons=1.00 t=14.28s
+B3-LLM-v4+base__redact__rewrite          R=0.982 P=0.986 HN=0.05 CLR=0.016 hist=14 py=0.9976 json=1.000 tests=0/2 cons=1.00 t=17.75s

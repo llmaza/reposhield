@@ -1,0 +1,28 @@
+{
+ "summary": "12 failed, 1820 passed, 2 skipped, 3692 warnings, 104 subtests passed in 98.28s (0:01:38)",
+ "passed": 1820,
+ "failed": 12,
+ "failed_tests": [
+  "tests/functional/catalogue/test_catalogue.py::TestProductListView::test_is_public_off",
+  "tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_when_moving_category_to_new_sibling",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order",
+  "tests/integration/core/test_loading.py::TestDynamicLoadingOn3rdPartyApps::test_load_core_3rd_party_class_correctly",
+  "tests/integration/core/test_loading.py::TestDynamicLoadingOn3rdPartyApps::test_load_overriden_3rd_party_class_correctly",
+  "tests/integration/dashboard/test_catalogue_bulk_actions.py::TestSetProductPriceAction::test_decrease_by_percentage_clamps_to_zero",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_single_usage",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_voucher_single_usage",
+  "tests/unit/core/test_thumbnails.py::TestThumbnailer::test_easy_thumbnails",
+  "tests/unit/core/test_thumbnails.py::TestThumbnailer::test_sorl_thumbnail"
+ ],
+ "confirmed_failures": [
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_single_usage",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_voucher_single_usage"
+ ],
+ "new_upstream_failures": [],
+ "company_failures": []
+}

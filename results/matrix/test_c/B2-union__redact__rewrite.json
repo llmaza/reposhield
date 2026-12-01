@@ -1,0 +1,211 @@
+{
+ "config": "B2-union__redact__rewrite",
+ "split": "test_c",
+ "detector": "B2-union",
+ "policy": "redact",
+ "history": "rewrite",
+ "k_anon": null,
+ "detect_seconds": 0.05,
+ "pipeline_seconds": 9.16,
+ "n_spans": 13890,
+ "files_changed": 1021,
+ "detection": {
+  "mention_recall": 0.8482367758186398,
+  "precision_injected_files": 0.5035663338088445,
+  "f1_injected_files": 0.6319610901302556,
+  "precision_all_files": 0.05098945543839376,
+  "entity_recall": 0.7440677966101695,
+  "critical_entity_recall": 0.7266514806378133,
+  "recall_by_category": {
+   "DIRECT": 0.8907996560619088,
+   "ORG": 0.6204081632653061,
+   "QUASI": 0.8676470588235294,
+   "SECRET": 0.9318181818181818
+  },
+  "recall_by_subtype": {
+   "AWS_KEY_ID": 1.0,
+   "AWS_SECRET": 1.0,
+   "BASIC_AUTH_CREDENTIAL": 0.5,
+   "CUSTOMER_ID": 0.134,
+   "CUSTOMER_ORG": 0.8,
+   "DATE_OF_BIRTH": 0.983,
+   "DB_URL_PASSWORD": 1.0,
+   "DJANGO_SECRET": 0.5,
+   "EMAIL": 1.0,
+   "GENERIC_TOKEN": 0.8,
+   "GITHUB_PAT": 1.0,
+   "IBAN": 1.0,
+   "INTERNAL_DOMAIN": 0.156,
+   "INTERNAL_HOST": 0.174,
+   "INTERNAL_IP": 1.0,
+   "INTERNAL_URL": 0.0,
+   "JWT": 1.0,
+   "ORG_DOMAIN": 0.897,
+   "PASSWORD": 1.0,
+   "PAYMENT_CARD": 1.0,
+   "PERSON_NAME": 0.977,
+   "PHONE": 0.911,
+   "POSTCODE": 0.2,
+   "PRIVATE_KEY": 1.0,
+   "PROJECT_CODE": 0.25,
+   "SENDGRID": 1.0,
+   "SLACK_BOT": 1.0,
+   "SLACK_WEBHOOK": 1.0,
+   "STREET_ADDRESS": 1.0,
+   "STRIPE_LIVE": 1.0,
+   "VENDOR_ORG": 0.75
+  },
+  "hard_negative_fpr": 0.717391304347826,
+  "spans": 13890,
+  "merged_spans": 13862,
+  "fp_spans_injected": 696,
+  "collateral_spans_upstream": 12444,
+  "tp_spans": 706
+ },
+ "privacy": {
+  "critical_leakage_rate": 0.272108843537415,
+  "blind_family_c_critical": "5/48",
+  "critical_leaked": 120,
+  "critical_total": 441,
+  "any_leakage_rate": 0.23986486486486486,
+  "leakage_by_category": {
+   "DIRECT": 0.27884615384615385,
+   "QUASI": 0.0743801652892562,
+   "SECRET": 0.16,
+   "ORG": 0.43333333333333335
+  },
+  "leakage_by_subtype": {
+   "BASIC_AUTH_CREDENTIAL": "1/1",
+   "CUSTOMER_ID": "107/111",
+   "CUSTOMER_ORG": "1/5",
+   "DJANGO_SECRET": "1/2",
+   "GENERIC_TOKEN": "1/2",
+   "INTERNAL_DOMAIN": "1/1",
+   "INTERNAL_HOST": "4/8",
+   "INTERNAL_URL": "4/7",
+   "ORG_DOMAIN": "1/6",
+   "PASSWORD": "1/3",
+   "PERSON_NAME": "6/120",
+   "PHONE": "3/21",
+   "POSTCODE": "9/12",
+   "PROJECT_CODE": "1/1",
+   "VENDOR_ORG": "1/1"
+  },
+  "leak_channels": {
+   "tree": 141,
+   "history": 142,
+   "report": 0
+  },
+  "history_only_leaked": "1/2",
+  "artifact_leakage_rate": 0.009688581314878892,
+  "files_with_critical_leak": 14,
+  "hard_negatives_preserved": 0.3333333333333333,
+  "git_history_present": true,
+  "leaked_examples": [
+   [
+    "BASIC_AUTH_CREDENTIAL",
+    "history"
+   ],
+   [
+    "CUSTOMER_ID",
+    "history"
+   ],
+   [
+    "CUSTOMER_ORG",
+    "history"
+   ],
+   [
+    "DJANGO_SECRET",
+    "history"
+   ],
+   [
+    "GENERIC_TOKEN",
+    "history"
+   ],
+   [
+    "INTERNAL_DOMAIN",
+    "history"
+   ],
+   [
+    "INTERNAL_HOST",
+    "history"
+   ],
+   [
+    "INTERNAL_URL",
+    "history"
+   ],
+   [
+    "ORG_DOMAIN",
+    "history"
+   ],
+   [
+    "PASSWORD",
+    "history"
+   ],
+   [
+    "PERSON_NAME",
+    "history"
+   ],
+   [
+    "PHONE",
+    "history"
+   ],
+   [
+    "POSTCODE",
+    "history"
+   ],
+   [
+    "PROJECT_CODE",
+    "history"
+   ],
+   [
+    "VENDOR_ORG",
+    "history"
+   ]
+  ]
+ },
+ "consistency": {
+  "forms_with_multiple_mentions": 151,
+  "consistency_rate": 1.0,
+  "replacement_collisions": 19
+ },
+ "static": {
+  "validity": {
+   "json": 0.8095238095238095,
+   "yaml": 0.4444444444444444,
+   "python": 0.5541022592152199,
+   "toml": 1.0,
+   "csv": 0.14285714285714285
+  },
+  "broken_files": [
+   ".github/dependabot.yml",
+   ".github/workflows/nightly-reindex.yml",
+   ".github/workflows/test.yml",
+   ".readthedocs.yaml",
+   "app.json",
+   "codecov.yml",
+   "docs/source/conf.py",
+   "sandbox/apps/sitemaps.py",
+   "sandbox/apps/user/models.py",
+   "sandbox/fixtures/books.computers-in-fiction.csv",
+   "sandbox/fixtures/books.essential.csv",
+   "sandbox/fixtures/books.hacking.csv",
+   "sandbox/fixtures/orders.json",
+   "sandbox/settings.py",
+   "sandbox/urls.py",
+   "src/oscar/apps/address/abstract_models.py",
+   "src/oscar/apps/address/admin.py",
+   "src/oscar/apps/address/forms.py",
+   "src/oscar/apps/address/migrations/0001_initial.py",
+   "src/oscar/apps/address/migrations/0002_auto_20150927_1547.py"
+  ],
+  "n_broken": 390
+ },
+ "company_tests": {
+  "passed": 0,
+  "failed": 0,
+  "failed_tests": [],
+  "pass_rate": 0.0,
+  "collect_error": true
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "B1:pseudo": {
+  "tasks": {
+   "vip-tier-case": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "db-password-unquote": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "region-from-postcode": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "profile-by-email": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   }
+  },
+  "valid_tasks": 0,
+  "n_tasks": 4,
+  "ref_reward_mean": 0.0,
+  "critical_leakage_rate": 0.5703703703703704
+ },
+ "B1:redact": {
+  "tasks": {
+   "vip-tier-case": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "db-password-unquote": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "region-from-postcode": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "profile-by-email": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   }
+  },
+  "valid_tasks": 0,
+  "n_tasks": 4,
+  "ref_reward_mean": 0.0,
+  "critical_leakage_rate": 0.5703703703703704
+ },
+ "B3-LLM:context@2": {
+  "tasks": {
+   "vip-tier-case": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 1.0,
+    "valid": true
+   },
+   "db-password-unquote": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 1.0,
+    "valid": true
+   },
+   "region-from-postcode": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 1.0,
+    "valid": true
+   },
+   "profile-by-email": {
+    "nochange": 0.0,
+    "wrong": 0.6666666666666666,
+    "ref": 1.0,
+    "valid": true
+   }
+  },
+  "valid_tasks": 4,
+  "n_tasks": 4,
+  "ref_reward_mean": 1.0,
+  "critical_leakage_rate": 0.0
+ },
+ "B3-LLM:context@5": {
+  "tasks": {
+   "vip-tier-case": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "db-password-unquote": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "region-from-postcode": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "profile-by-email": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   }
+  },
+  "valid_tasks": 0,
+  "n_tasks": 4,
+  "ref_reward_mean": 0.0,
+  "critical_leakage_rate": 0.0
+ },
+ "B3-LLM:pseudo": {
+  "tasks": {
+   "vip-tier-case": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 1.0,
+    "valid": true
+   },
+   "db-password-unquote": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 1.0,
+    "valid": true
+   },
+   "region-from-postcode": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 1.0,
+    "valid": true
+   },
+   "profile-by-email": {
+    "nochange": 0.0,
+    "wrong": 0.6666666666666666,
+    "ref": 1.0,
+    "valid": true
+   }
+  },
+  "valid_tasks": 4,
+  "n_tasks": 4,
+  "ref_reward_mean": 1.0,
+  "critical_leakage_rate": 0.0
+ },
+ "B3-LLM:redact": {
+  "tasks": {
+   "vip-tier-case": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "db-password-unquote": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "region-from-postcode": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "profile-by-email": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   }
+  },
+  "valid_tasks": 0,
+  "n_tasks": 4,
+  "ref_reward_mean": 0.0,
+  "critical_leakage_rate": 0.0
+ },
+ "B3-LLM:typed": {
+  "tasks": {
+   "vip-tier-case": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "db-password-unquote": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "region-from-postcode": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   },
+   "profile-by-email": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 0.0,
+    "valid": false
+   }
+  },
+  "valid_tasks": 0,
+  "n_tasks": 4,
+  "ref_reward_mean": 0.0,
+  "critical_leakage_rate": 0.0
+ },
+ "original": {
+  "tasks": {
+   "vip-tier-case": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 1.0,
+    "valid": true
+   },
+   "db-password-unquote": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 1.0,
+    "valid": true
+   },
+   "region-from-postcode": {
+    "nochange": 0.0,
+    "wrong": 0.0,
+    "ref": 1.0,
+    "valid": true
+   },
+   "profile-by-email": {
+    "nochange": 0.0,
+    "wrong": 0.6666666666666666,
+    "ref": 1.0,
+    "valid": true
+   }
+  },
+  "valid_tasks": 4,
+  "n_tasks": 4,
+  "ref_reward_mean": 1.0,
+  "critical_leakage_rate": null
+ }
+}

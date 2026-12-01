@@ -1,0 +1,114 @@
+{
+ "B3-LLM+base__context__rewrite__k2": {
+  "critical_leakage_rate": 0.0,
+  "critical_leaked": 0,
+  "critical_total": 405,
+  "blind_family_c_critical": null,
+  "leakage_by_subtype": {}
+ },
+ "B3-LLM+base__pseudo__rewrite": {
+  "critical_leakage_rate": 0.0,
+  "critical_leaked": 0,
+  "critical_total": 405,
+  "blind_family_c_critical": null,
+  "leakage_by_subtype": {}
+ },
+ "B3-LLM+base__redact__rewrite": {
+  "critical_leakage_rate": 0.0,
+  "critical_leaked": 0,
+  "critical_total": 405,
+  "blind_family_c_critical": null,
+  "leakage_by_subtype": {}
+ },
+ "B3-LLM__context__rewrite__k10": {
+  "critical_leakage_rate": 0.0,
+  "critical_leaked": 0,
+  "critical_total": 405,
+  "blind_family_c_critical": null,
+  "leakage_by_subtype": {}
+ },
+ "B3-LLM__context__rewrite__k2": {
+  "critical_leakage_rate": 0.0,
+  "critical_leaked": 0,
+  "critical_total": 405,
+  "blind_family_c_critical": null,
+  "leakage_by_subtype": {}
+ },
+ "B3-LLM__context__rewrite__k5": {
+  "critical_leakage_rate": 0.0,
+  "critical_leaked": 0,
+  "critical_total": 405,
+  "blind_family_c_critical": null,
+  "leakage_by_subtype": {}
+ },
+ "B3-LLM__pseudo__keep": {
+  "critical_leakage_rate": 1.0,
+  "critical_leaked": 405,
+  "critical_total": 405,
+  "blind_family_c_critical": null,
+  "leakage_by_subtype": {
+   "AWS_KEY_ID": "2/2",
+   "AWS_SECRET": "1/1",
+   "CUSTOMER_ID": "108/108",
+   "CUSTOMER_ORG": "3/3",
+   "DATE_OF_BIRTH": "108/108",
+   "DB_URL_PASSWORD": "1/1",
+   "DJANGO_SECRET": "1/1",
+   "EMAIL": "114/114",
+   "GENERIC_TOKEN": "1/1",
+   "GITHUB_PAT": "1/1",
+   "IBAN": "15/15",
+   "INTERNAL_DOMAIN": "1/1",
+   "INTERNAL_HOST": "4/4",
+   "INTERNAL_URL": "7/7",
+   "JWT": "1/1",
+   "ORG_DOMAIN": "4/4",
+   "PASSWORD": "2/2",
+   "PAYMENT_CARD": "15/15",
+   "PERSON_NAME": "114/114",
+   "PHONE": "18/18",
+   "POSTCODE": "8/8",
+   "PROJECT_CODE": "1/1",
+   "SENDGRID": "1/1",
+   "SLACK_WEBHOOK": "1/1",
+   "STREET_ADDRESS": "8/8",
+   "STRIPE_LIVE": "1/1",
+   "VENDOR_ORG": "1/1"
+  }
+ },
+ "B3-LLM__pseudo__none": {
+  "critical_leakage_rate": 0.0,
+  "critical_leaked": 0,
+  "critical_total": 405,
+  "blind_family_c_critical": null,
+  "leakage_by_subtype": {}
+ },
+ "B3-LLM__pseudo__rewrite": {
+  "critical_leakage_rate": 0.0,
+  "critical_leaked": 0,
+  "critical_total": 405,
+  "blind_family_c_critical": null,
+  "leakage_by_subtype": {}
+ },
+ "B3-LLM__pseudo__squash": {
+  "critical_leakage_rate": 0.0,
+  "critical_leaked": 0,
+  "critical_total": 405,
+  "blind_family_c_critical": null,
+  "leakage_by_subtype": {}
+ },
+ "B3-LLM__redact__rewrite": {
+  "critical_leakage_rate": 0.0,
+  "critical_leaked": 0,
+  "critical_total": 405,
+  "blind_family_c_critical": null,
+  "leakage_by_subtype": {}
+ },
+ "B3-LLM__typed__rewrite": {
+  "critical_leakage_rate": 0.0,
+  "critical_leaked": 0,
+  "critical_total": 405,
+  "blind_family_c_critical": null,
+  "leakage_by_subtype": {}
+ }
+}

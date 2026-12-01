@@ -1,0 +1,32 @@
+{
+ "summary": "SUMMARY 1820 passed, 12 failed, 2 skipped",
+ "passed": 1820,
+ "failed": 12,
+ "failed_tests": [
+  "tests/functional/catalogue/test_catalogue.py::TestProductListView::test_shows_add_to_basket_button_for_available_product",
+  "tests/functional/customer/test_wishlists.py::TestWishListUpdateView::test_change_name",
+  "tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_slugs_when_moving_category_to_new_parent",
+  "tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_when_moving_category_to_new_sibling",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_single_usage",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_voucher_single_usage",
+  "tests/integration/storefront_ext/test_crm.py::test_stored_address_hashes_are_current",
+  "tests/unit/core/test_thumbnails.py::TestThumbnailer::test_easy_thumbnails",
+  "tests/unit/core/test_thumbnails.py::TestThumbnailer::test_sorl_thumbnail"
+ ],
+ "confirmed_failures": [
+  "tests/integration/catalogue/test_category.py::TestCategoryFactory::test_updating_subtree_when_moving_category_to_new_sibling",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_analytics_event_triggered_only_on_first_view",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_missing_order_id_in_the_session",
+  "tests/integration/checkout/test_views.py::ThankYouViewTestCase::test_order_id_in_the_session_is_for_a_non_existent_order",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_single_usage",
+  "tests/integration/order/test_creator.py::TestConcurrentOrderPlacement::test_voucher_single_usage",
+  "tests/integration/storefront_ext/test_crm.py::test_stored_address_hashes_are_current"
+ ],
+ "new_upstream_failures": [],
+ "company_failures": [
+  "tests/integration/storefront_ext/test_crm.py::test_stored_address_hashes_are_current"
+ ]
+}

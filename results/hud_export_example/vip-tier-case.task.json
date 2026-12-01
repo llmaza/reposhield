@@ -1,0 +1,18 @@
+{
+ "description": "Support ticket: Karl Goodwin (KARL_GOODWIN@ZELCALBAR-DUNWICKLIN.IO) is being charged standard prices although zelcalbar-dunwicklin.io is on the gold programme. Emails typed in capitals by the CRM import are not matched. Fix `vip_tier` in storefront_ext/crm.py so tier matching is case-insensitive.",
+ "base_ref": "main",
+ "test_path": "tests/integration/storefront_ext/hidden",
+ "test_patch": "--- /dev/null\n+++ b/tests/integration/storefront_ext/hidden/test_vip_tier_case.py\n@@ -0,0 +1,9 @@\n+from storefront_ext import crm\n+\n+\n+def test_gold_uppercase_email():\n+    assert crm.vip_tier(\"KARL_GOODWIN@ZELCALBAR-DUNWICKLIN.IO\") == \"gold\"\n+\n+\n+def test_gold_mixed_case_domain():\n+    assert crm.vip_tier(\"karl_goodwin@zelcalbar-dunwicklin.io\") == \"gold\"\n",
+ "test_command": "PYTHONPATH=src:. DATABASE_ENGINE=django.db.backends.sqlite3 DATABASE_NAME=:memory: python -m pytest -q -p no:cacheprovider tests/integration/storefront_ext --junitxml={junit_path}",
+ "fail_to_pass": [
+  "tests/integration/storefront_ext/hidden/test_vip_tier_case.py::test_gold_uppercase_email",
+  "tests/integration/storefront_ext/hidden/test_vip_tier_case.py::test_gold_mixed_case_domain"
+ ],
+ "pass_to_pass": "tests/integration/storefront_ext (excluding test_stored_address_hashes_are_current)",
+ "provenance": {
+  "sanitizer": "RepoShield",
+  "variant": "B3-LLM__pseudo",
+  "split": "dev",
+  "reward_validated": true
+ }
+}

@@ -1,0 +1,33 @@
+built environments/build/hud/dev/B3-LLM-v4__pseudo
+built environments/build/hud/dev/B3-LLM-v4__redact
+built environments/build/hud/test_e/B3-LLM-v4__pseudo
+original vip-tier-case {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+original db-password-unquote {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+original region-from-postcode {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+original profile-by-email {'ref': 1.0, 'wrong': 0.6666666666666666, 'nochange': 0.0} valid
+B3-LLM__pseudo vip-tier-case {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+B3-LLM__pseudo db-password-unquote {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+B3-LLM__pseudo region-from-postcode {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+B3-LLM__pseudo profile-by-email {'ref': 1.0, 'wrong': 0.6666666666666666, 'nochange': 0.0} valid
+B3-LLM__redact vip-tier-case {'ref': 0.0, 'wrong': 0.0, 'nochange': 0.0} INVALID
+B3-LLM__redact db-password-unquote {'ref': 0.0, 'wrong': 0.0, 'nochange': 0.0} INVALID
+B3-LLM__redact region-from-postcode {'ref': 0.0, 'wrong': 0.0, 'nochange': 0.0} INVALID
+B3-LLM__redact profile-by-email {'ref': 0.0, 'wrong': 0.0, 'nochange': 0.0} INVALID
+B3-LLM-v4__pseudo vip-tier-case {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+B3-LLM-v4__pseudo db-password-unquote {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+B3-LLM-v4__pseudo region-from-postcode {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+B3-LLM-v4__pseudo profile-by-email {'ref': 1.0, 'wrong': 0.6666666666666666, 'nochange': 0.0} valid
+B3-LLM-v4__redact vip-tier-case {'ref': 0.0, 'wrong': 0.0, 'nochange': 0.0} INVALID
+B3-LLM-v4__redact db-password-unquote {'ref': 0.0, 'wrong': 0.0, 'nochange': 0.0} INVALID
+B3-LLM-v4__redact region-from-postcode {'ref': 0.0, 'wrong': 0.0, 'nochange': 0.0} INVALID
+B3-LLM-v4__redact profile-by-email {'ref': 0.0, 'wrong': 0.0, 'nochange': 0.0} INVALID
+workspace /var/folders/mc/t0jnkws13kb9nlsmd1gq7f100000gn/T/reposhield-hud-ws-qn5pxs38
+original vip-tier-case {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+original db-password-unquote {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+original region-from-postcode {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+original profile-by-email {'ref': 1.0, 'wrong': 0.6666666666666666, 'nochange': 0.0} valid
+B3-LLM-v4__pseudo vip-tier-case {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+B3-LLM-v4__pseudo db-password-unquote {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+B3-LLM-v4__pseudo region-from-postcode {'ref': 1.0, 'wrong': 0.0, 'nochange': 0.0} valid
+B3-LLM-v4__pseudo profile-by-email {'ref': 1.0, 'wrong': 0.6666666666666666, 'nochange': 0.0} valid
+workspace /var/folders/mc/t0jnkws13kb9nlsmd1gq7f100000gn/T/reposhield-hud-ws-9z2gk8h2

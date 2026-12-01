@@ -1,0 +1,2 @@
+# HUD SDK pin used by environments/hud_env.py and environments/hud_run.py (Python 3.11-3.12)
+hud==0.6.24
